@@ -1,0 +1,43 @@
+# Community Resources (Unofficial)
+
+All of these are independent, unofficial, and built from the public outline. Quality varies; cross-check anything that disagrees with a primary source.
+
+## Interactive trainers & practice banks (GitHub)
+
+| Repo | What you get | Live link | License |
+|---|---|---|---|
+| [sebastianmaute/isc2aisecurityexam](https://github.com/sebastianmaute/isc2aisecurityexam) | Browser trainer: ~1,600 flashcards in 14 decks (domains, OWASP LLM + Agentic, ATLAS, NIST, CSA, EU AI Act, 42001), ~1,450 quiz items, 160-q timed mock, weak-spot mode, mindmap PDFs, **audio course** (7 core + 10 bonus episodes) | [trainer](https://sebastianmaute.github.io/isc2aisecurityexam/trainer/) | EUPL-1.2 (CSA-derived parts non-commercial) |
+| [QuantumBitX/ai-security-pilot-prep](https://github.com/QuantumBitX/ai-security-pilot-prep) | Self-paced course: 184 narrated videos, ~1,350 questions, **two 160-q mocks**, date-based study planner, BEST/MOST/FIRST-style scenarios | [course](https://quantumbitx.github.io/ai-security-pilot-prep) | see repo |
+| [galloway03/ai-security-trainer](https://github.com/galloway03/ai-security-trainer) | Lesson per subdomain with traps/exam tips, 500 questions with "where to read more", weighted 160/180 timed exams, daily streak check | [trainer](https://galloway03.github.io/ai-security-trainer/) | see repo |
+| [maxbiddle-cobra/ISC2-AI](https://github.com/maxbiddle-cobra/ISC2-AI) | Mobile-friendly app, 500 items across all objectives, explanations for each distractor, adaptive review | — | see repo |
+| [sadanandann/ISC2-AI-Security](https://github.com/sadanandann/ISC2-AI-Security) | 32-day plan site with linked free sources per task, 41-task coverage tracker, adaptive quiz | — | see repo |
+
+⚠️ Skip repos that advertise "exam questions" or "dumps" — pilot exam content is confidential under the ISC2 NDA, and anything claiming to be real items is either fake or a violation.
+
+## Unofficial study guides (books)
+
+| Guide | Size / features | Where | Notes |
+|---|---|---|---|
+| **AI Security Pilot Exam Study Guide v2.0** — Chatchawarn Jirupathum (20 Nov 2026) | 343 pp; every objective incl. 1.4–1.7; running "HomeWave" case; 21 real-world cases; 264 diagrams; 67 practice Qs; Appendix A framework tables; glossary; **7-day final plan** | Shared by the author (LinkedIn: chatchawarnjirupathum) | Free for non-commercial study; share only the **unchanged** PDF with credit. Uses **OWASP LLM 2026** numbering ✅ |
+| **Unofficial Study Guide: ISC2 AI Security Certification Pilot Exam** — port502 | Ch 0 intro, Ch 1–6 domains by subsection, Ch 7 flashcard tables, Ch 8 **two full practice exams** (second at CISSP difficulty) | [GitHub PDF](https://github.com/port502/isc2-AI-Cert-Book/blob/main/ISC2_AI_Cert_Unofficial_Book.pdf) | CC BY-SA 4.0 |
+| **CLLMSP Official Study Guide & Reference Handbook** — Red Team Leaders (v1.0, 2026) | 26 pp, 9 modules: LLM fundamentals, OWASP LLM, jailbreak taxonomy, governance, privacy/PETs, **MCP security**, agents & vibe coding, AppSec for AI, IAM/vector DB/IR | Course handout (not redistributable) | Good compact read for Domains 4–6. ⚠️ Uses the **2023 (v1.1) OWASP numbering** (e.g., LLM02 = Insecure Output Handling) — *not* the 2026 list. See [cheat-sheets/owasp-llm-top10-versions.md](../cheat-sheets/owasp-llm-top10-versions.md) |
+
+## Video & audio
+
+| Resource | Format | Link |
+|---|---|---|
+| **Hub City Learning — "ISC2 AI Security Certification"** | YouTube playlist, 44 videos, one per outline item, beginner-friendly | [playlist](https://www.youtube.com/playlist?list=PLXdTYT1tTuMc) |
+| sebastianmaute audio course | ~17 episodes, 6–11 min each (good for the commute) | [podcast/](https://github.com/sebastianmaute/isc2aisecurityexam/tree/main/podcast) |
+| QuantumBitX narrated modules | 184 short videos | [course](https://quantumbitx.github.io/ai-security-pilot-prep) |
+
+## Articles worth a skim
+
+- ISC2 — [What will the AI Security certification cover?](https://www.isc2.org/insights/2026/10/what-will-the-isc2-ai-security-certification-cover)
+- DEV Community — [Pilot exam outline, domains and who can take it](https://dev.to/ondrejka/isc2-ai-security-certification-pilot-exam-outline-domains-and-who-can-take-it-3k67)
+- Infosecurity Magazine — [First ISC2 AI Security certification expected early 2027](https://infosecurity-magazine.com/news/first-isc2-ai-security)
+
+## Suggested combo
+
+- **Read:** one full guide (Jirupathum v2.0 *or* port502) + CLLMSP for MCP/agents.
+- **Drill:** sebastianmaute flashcards daily + one QuantumBitX or galloway03 160-q timed mock per week.
+- **Listen:** Hub City Learning playlist / audio course during dead time.
