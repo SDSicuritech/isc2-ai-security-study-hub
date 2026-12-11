@@ -8,6 +8,7 @@ Second sweep of GitHub, YouTube and the web. Same rules: unofficial, verify agai
 |---|---|---|
 | **Movaci — AI Security Study** | Free app, no sign-up: 447 practice Qs with an explanation for every option, 160-item pilot-format exam, spaced-repetition flashcards, interactive mindmaps, study plan; domain guides also work without JavaScript | [aisec.movaci.study](https://aisec.movaci.study/) |
 | **Dr. Mel Fenner — Free-First Study Guide** | Free sources mapped to every domain, a 9-week plan, and per-domain study notes (with diagrams) that each end with 12 ISC2-style practice questions + answer key | [drmelfenner.com/ai-security-study-guide](https://drmelfenner.com/ai-security-study-guide/) |
+| **David Moalem — ISC2 AI Security "11th Hour" Cram Sheet** | 21-page final-review sheet: one quick answer for every exam objective (197 of 197), bold key terms first, organized by outline ID. Built for last-minute review, not as a primary study source | LinkedIn document post by David Moalem (CRISC, CISM, CISSP, CISA) |
 | **ISC2 AI Security Study Group** (independent) | Free study guide + six exercises built on the pilot outline; free waitlist for a *planned paid* live study group | [aisecuritystudygroup.com](https://aisecuritystudygroup.com/) |
 
 ## More video

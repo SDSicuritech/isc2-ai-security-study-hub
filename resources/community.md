@@ -18,7 +18,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 
 | Guide | Size / features | Where | Notes |
 |---|---|---|---|
-| **AI Security Pilot Exam Study Guide v2.0** — Chatchawarn Jirupathum (20 Nov 2026) | 343 pp; every objective incl. 1.4–1.7; running "HomeWave" case; 21 real-world cases; 264 diagrams; 67 practice Qs; Appendix A framework tables; glossary; **7-day final plan** | Shared by the author (LinkedIn: chatchawarnjirupathum) | Free for non-commercial study; share only the **unchanged** PDF with credit. Uses **OWASP LLM 2026** numbering ✅ |
+| **AI Security Pilot Exam Study Guide v2.0** — Chatchawarn Jirupathum (20 Nov 2026) | 343 pp; every objective incl. 1.4–1.7; running "HomeWave" case; 21 real-world cases; 264 diagrams; 67 practice Qs; Appendix A framework tables; glossary; **7-day final plan** | [PDF download (author's LinkedIn link)](https://lnkd.in/gB3ED78c) · author: [Chatchawarn Jirupathum](https://www.linkedin.com/in/chatchawarnjirupathum/) | Free for non-commercial study; share only the **unchanged** PDF with credit. Uses **OWASP LLM 2026** numbering ✅ |
 | **Unofficial Study Guide: ISC2 AI Security Certification Pilot Exam** — port502 | Ch 0 intro, Ch 1–6 domains by subsection, Ch 7 flashcard tables, Ch 8 **two full practice exams** (second at CISSP difficulty) | [GitHub PDF](https://github.com/port502/isc2-AI-Cert-Book/blob/main/ISC2_AI_Cert_Unofficial_Book.pdf) | CC BY-SA 4.0 |
 | **CLLMSP Official Study Guide & Reference Handbook** — Red Team Leaders (v1.0, 2026) | 26 pp, 9 modules: LLM fundamentals, OWASP LLM, jailbreak taxonomy, governance, privacy/PETs, **MCP security**, agents & vibe coding, AppSec for AI, IAM/vector DB/IR | Course handout (not redistributable) | Good compact read for Domains 4–6. ⚠️ Uses the **2023 (v1.1) OWASP numbering** (e.g., LLM02 = Insecure Output Handling) — *not* the 2026 list. See [cheat-sheets/owasp-llm-top10-versions.md](../cheat-sheets/owasp-llm-top10-versions.md) |
 
@@ -27,7 +27,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 | Resource | Format | Link |
 |---|---|---|
 | **Hub City Learning — "ISC2 AI Security Certification"** | YouTube playlist, 44 videos, one per outline item, beginner-friendly | [playlist](https://www.youtube.com/playlist?list=PLXdTYT1tTuMc) |
-| sebastianmaute audio course | ~17 episodes, 6–11 min each (good for the commute) | [podcast/](https://github.com/sebastianmaute/isc2aisecurityexam/tree/main/podcast) |
+| Sebastian Maute's audio course | ~17 episodes, 6–11 min each (good for the commute) | [podcast/](https://github.com/sebastianmaute/isc2aisecurityexam/tree/main/podcast) · [his LinkedIn post](https://lnkd.in/p/gcSYwJAq) |
 | QuantumBitX narrated modules | 184 short videos | [course](https://quantumbitx.github.io/ai-security-pilot-prep) |
 
 ## Articles worth a skim
