@@ -170,7 +170,7 @@ Second sweep of GitHub, YouTube and the web. Same rules: unofficial, verify agai
 |---|---|---|
 | **Movaci — AI Security Study** | Free app, no sign-up: 447 practice Qs with an explanation for every option, 160-item pilot-format exam, spaced-repetition flashcards, interactive mindmaps, study plan; domain guides also work without JavaScript | [aisec.movaci.study](https://aisec.movaci.study/) |
 | **Dr. Mel Fenner — Free-First Study Guide** | Free sources mapped to every domain, a 9-week plan, and per-domain study notes (with diagrams) that each end with 12 ISC2-style practice questions + answer key | [drmelfenner.com/ai-security-study-guide](https://drmelfenner.com/ai-security-study-guide/) |
-| **David Moalem — ISC2 AI Security "11th Hour" Cram Sheet** | 21-page final-review sheet: one quick answer for every exam objective (197 of 197), bold key terms first, organized by outline ID. Built for last-minute review, not as a primary study source | LinkedIn document post by David Moalem (CRISC, CISM, CISSP, CISA) |
+| **David Moalem — ISC2 AI Security "11th Hour" Cram Sheet** | 21-page final-review sheet: one quick answer for every exam objective (197 of 197), bold key terms first, organized by outline ID. Built for last-minute review, not as a primary study source | [LinkedIn post](https://lnkd.in/p/enMhFxdG) by David Moalem (CRISC, CISM, CISSP, CISA) |
 | **ISC2 AI Security Study Group** (independent) | Free study guide + six exercises built on the pilot outline; free waitlist for a *planned paid* live study group | [aisecuritystudygroup.com](https://aisecuritystudygroup.com/) |
 
 ### More video
@@ -848,7 +848,7 @@ This hub links to free work that other people built and shared. Full credit to t
 | Contributor | Contribution |
 |---|---|
 | [Chatchawarn Jirupathum](https://www.linkedin.com/in/chatchawarnjirupathum/) | AI Security Pilot Exam Study Guide v2.0 (343 pp) · [PDF](https://lnkd.in/gB3ED78c) |
-| David Moalem (CRISC, CISM, CISSP, CISA) | "11th Hour" Cram Sheet: 21 pages, one quick answer for all 197 objectives (LinkedIn document post) |
+| David Moalem (CRISC, CISM, CISSP, CISA) | "11th Hour" Cram Sheet: 21 pages, one quick answer for all 197 objectives · [LinkedIn post](https://lnkd.in/p/enMhFxdG) |
 | Sebastian Maute ([sebastianmaute](https://github.com/sebastianmaute/isc2aisecurityexam)) | Browser trainer, flashcards, mock exams and audio course · [LinkedIn post](https://lnkd.in/p/gcSYwJAq) |
 | John Shi ([port502](https://github.com/port502/isc2-AI-Cert-Book)) | Unofficial Study Guide with two full practice exams (CC BY-SA 4.0) |
 | [QuantumBitX](https://github.com/QuantumBitX/ai-security-pilot-prep) | 184 narrated videos, two 160-question mock exams |
