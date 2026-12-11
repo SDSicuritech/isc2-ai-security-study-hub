@@ -16,6 +16,7 @@ Everything on one page: every resource, course, framework, cheat sheet, the stud
 8. [Study plan](#study-plan)
 9. Cheat sheets: [OWASP version trap](#owasp-llm-top10-versions) · [Frameworks quick reference](#frameworks-quick-ref) · [Exam technique](#exam-technique)
 10. Domain notes: [D1](#domain-1) · [D2](#domain-2) · [D3](#domain-3) · [D4](#domain-4) · [D5](#domain-5) · [D6](#domain-6)
+11. [Community credits](#credits)
 
 ---
 
@@ -836,6 +837,30 @@ Tied for heaviest. Classic IR lifecycle (prepare → detect/analyze → contain 
 Existing pentest methodology (PTES/OWASP WSTG) carries over; add: prompt-level attack libraries, success-rate reporting for probabilistic behavior, and model/dataset artifacts as in-scope assets.
 
 </details>
+
+---
+
+<a id="credits"></a>
+## Community credits
+
+This hub links to free work that other people built and shared. Full credit to them; please star their repos and thank them.
+
+| Contributor | Contribution |
+|---|---|
+| [Chatchawarn Jirupathum](https://www.linkedin.com/in/chatchawarnjirupathum/) | AI Security Pilot Exam Study Guide v2.0 (343 pp) · [PDF](https://lnkd.in/gB3ED78c) |
+| David Moalem (CRISC, CISM, CISSP, CISA) | "11th Hour" Cram Sheet: 21 pages, one quick answer for all 197 objectives (LinkedIn document post) |
+| Sebastian Maute ([sebastianmaute](https://github.com/sebastianmaute/isc2aisecurityexam)) | Browser trainer, flashcards, mock exams and audio course · [LinkedIn post](https://lnkd.in/p/gcSYwJAq) |
+| John Shi ([port502](https://github.com/port502/isc2-AI-Cert-Book)) | Unofficial Study Guide with two full practice exams (CC BY-SA 4.0) |
+| [QuantumBitX](https://github.com/QuantumBitX/ai-security-pilot-prep) | 184 narrated videos, two 160-question mock exams |
+| A&M Strategies ([galloway03](https://github.com/galloway03/ai-security-trainer)) | Trainer with 500 questions and weighted timed exams |
+| [maxbiddle-cobra](https://github.com/maxbiddle-cobra/ISC2-AI) | Mobile-friendly study app |
+| [sadanandann](https://github.com/sadanandann/ISC2-AI-Security) | Adaptive 32-day study site |
+| [Dr. Mel Fenner](https://drmelfenner.com/ai-security-study-guide/) | Free-first study guide and per-domain notes |
+| [Movaci](https://aisec.movaci.study/) | Free study app, 447 explained questions, pilot-format exam |
+| Hub City Learning · Cert Espresso | Free YouTube courses covering the full outline |
+| Red Team Leaders | CLLMSP handbook (not redistributable; not included here) |
+
+Missing someone? Open an issue and I'll add you.
 
 ---
 
