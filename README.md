@@ -43,6 +43,7 @@ resources/
   community.md                 ← GitHub trainers, unofficial books, YouTube, audio, practice banks
   frameworks-free.md           ← free primary sources (NIST, OWASP, MITRE, EU, ISO, CSA) mapped to objectives
   courses-labs-tools.md        ← free/paid courses, hands-on labs, red-team tooling
+  more-resources.md            ← 2nd sweep: Movaci app, Fenner notes, Cert Espresso, MS red-team labs, MCP, awesome lists
 notes/
   domain-1.md … domain-6.md    ← my summary notes, objective by objective
 cheat-sheets/
