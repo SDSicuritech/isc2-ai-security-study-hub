@@ -11,6 +11,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 | [galloway03/ai-security-trainer](https://github.com/galloway03/ai-security-trainer) | Lesson per subdomain with traps/exam tips, 500 questions with "where to read more", weighted 160/180 timed exams, daily streak check | [trainer](https://galloway03.github.io/ai-security-trainer/) | see repo |
 | [maxbiddle-cobra/ISC2-AI](https://github.com/maxbiddle-cobra/ISC2-AI) | Mobile-friendly app, 500 items across all objectives, explanations for each distractor, adaptive review | — | see repo |
 | [sadanandann/ISC2-AI-Security](https://github.com/sadanandann/ISC2-AI-Security) | 32-day plan site with linked free sources per task, 41-task coverage tracker, adaptive quiz | — | see repo |
+| [darrylmacleod/ai-security-fundamentals](https://github.com/darrylmacleod/ai-security-fundamentals) | Single-file offline study app (no install, no network calls; progress saved locally): ISC2 AI Security plus ISACA AAISM/AAIR/AAIA/AAIG and IAPP AIGP outlines, 16 learning modules, OWASP LLM Top 10 (2025 vs **2026**) and Agentic Top 10, full **MITRE ATLAS** matrix, 28 source-linked framework pages, cert crosswalk, 10 case studies, original practice quizzes | Download `ai-security-fundamentals.html` and open it in a browser | Apache-2.0 |
 
 ⚠️ Skip repos that advertise "exam questions" or "dumps" — pilot exam content is confidential under the ISC2 NDA, and anything claiming to be real items is either fake or a violation.
 
