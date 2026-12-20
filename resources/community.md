@@ -26,7 +26,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 
 | Resource | Format | Link |
 |---|---|---|
-| **Hub City Learning — "ISC2 AI Security Certification"** | YouTube playlist, 44 videos, one per outline item, beginner-friendly | [playlist](https://www.youtube.com/playlist?list=PLXdTYT1tTuMc) |
+| **Hub City Learning — "ISC2 AI Security Certification"** | YouTube playlist, 44 videos, one per outline item, beginner-friendly | [channel](https://www.youtube.com/@HubCityLearning) · [playlist](https://www.youtube.com/playlist?list=PLXdTYT1tTuMc) |
 | Sebastian Maute's audio course | ~17 episodes, 6–11 min each (good for the commute) | [podcast/](https://github.com/sebastianmaute/isc2aisecurityexam/tree/main/podcast) · [his LinkedIn post](https://lnkd.in/p/gcSYwJAq) |
 | QuantumBitX narrated modules | 184 short videos | [course](https://quantumbitx.github.io/ai-security-pilot-prep) |
 
