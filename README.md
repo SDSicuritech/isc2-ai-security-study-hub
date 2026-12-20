@@ -288,6 +288,7 @@ Not required for the exam, but hands-on time makes Domains 4–6 scenarios much 
 | IAPP AIGP (AI Governance Professional) body of knowledge | EU AI Act, risk, impact assessments — Domain 2 |
 | SANS SEC545 / SEC495 (GenAI & LLM security) | Deep technical; expensive |
 | CLLMSP (Red Team Leaders) | Handbook covers MCP/agents well |
+| [Durga Analytics — CISSP Prep 2027](https://durgaanalytics.podia.com/cissp-prep-2027) | $299, self-paced. CISSP prep, not AI Security pilot prep: built for the 2027 CISSP outline (exams from 15 Apr 2027). 80 chapters, each with PDF, audio and video; 5 full mock exams; includes AI ethics and AI threats topics |
 
 ### Hands-on labs & CTFs
 
