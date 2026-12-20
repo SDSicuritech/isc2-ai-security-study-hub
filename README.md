@@ -143,7 +143,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 
 | Resource | Format | Link |
 |---|---|---|
-| **Hub City Learning — "ISC2 AI Security Certification"** | YouTube playlist, 44 videos, one per outline item, beginner-friendly | [playlist](https://www.youtube.com/playlist?list=PLXdTYT1tTuMc) |
+| **Hub City Learning — "ISC2 AI Security Certification"** | YouTube playlist, 44 videos, one per outline item, beginner-friendly | [channel](https://www.youtube.com/@HubCityLearning) · [playlist](https://www.youtube.com/playlist?list=PLXdTYT1tTuMc) |
 | Sebastian Maute's audio course | ~17 episodes, 6–11 min each (good for the commute) | [podcast/](https://github.com/sebastianmaute/isc2aisecurityexam/tree/main/podcast) · [his LinkedIn post](https://lnkd.in/p/gcSYwJAq) |
 | QuantumBitX narrated modules | 184 short videos | [course](https://quantumbitx.github.io/ai-security-pilot-prep) |
 
@@ -274,7 +274,7 @@ Not required for the exam, but hands-on time makes Domains 4–6 scenarios much 
 | Course | Provider | Covers |
 |---|---|---|
 | Red Teaming LLM Applications | DeepLearning.AI (short course) | Jailbreaks, prompt injection testing, Giskard scanning — 6.4 |
-| Hub City Learning — ISC2 AI Security playlist | YouTube | Whole outline, item by item |
+| [Hub City Learning](https://www.youtube.com/@HubCityLearning) — ISC2 AI Security playlist | YouTube | Whole outline, item by item |
 | Microsoft AI Red Team resources & PyRIT docs | Microsoft (learn.microsoft.com / GitHub) | Red-team methodology, automation — 6.4 |
 | Google SAIF & AI security learning | Google | Secure-by-design AI — 4.1 |
 | NIST AI RMF Playbook walk-through | NIST AIRC | Governance actions per subcategory — 2.1/2.3 |
@@ -857,7 +857,7 @@ This hub links to free work that other people built and shared. Full credit to t
 | [sadanandann](https://github.com/sadanandann/ISC2-AI-Security) | Adaptive 32-day study site |
 | [Dr. Mel Fenner](https://drmelfenner.com/ai-security-study-guide/) | Free-first study guide and per-domain notes |
 | [Movaci](https://aisec.movaci.study/) | Free study app, 447 explained questions, pilot-format exam |
-| Hub City Learning · Cert Espresso | Free YouTube courses covering the full outline |
+| [Hub City Learning](https://www.youtube.com/@HubCityLearning) · Cert Espresso | Free YouTube courses covering the full outline |
 | Red Team Leaders | CLLMSP handbook (not redistributable; not included here) |
 
 Missing someone? Open an issue and I'll add you.
