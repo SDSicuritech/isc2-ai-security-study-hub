@@ -7,7 +7,7 @@ Not required for the exam, but hands-on time makes Domains 4–6 scenarios much 
 | Course | Provider | Covers |
 |---|---|---|
 | Red Teaming LLM Applications | DeepLearning.AI (short course) | Jailbreaks, prompt injection testing, Giskard scanning — 6.4 |
-| Hub City Learning — ISC2 AI Security playlist | YouTube | Whole outline, item by item |
+| [Hub City Learning](https://www.youtube.com/@HubCityLearning) — ISC2 AI Security playlist | YouTube | Whole outline, item by item |
 | Microsoft AI Red Team resources & PyRIT docs | Microsoft (learn.microsoft.com / GitHub) | Red-team methodology, automation — 6.4 |
 | Google SAIF & AI security learning | Google | Secure-by-design AI — 4.1 |
 | NIST AI RMF Playbook walk-through | NIST AIRC | Governance actions per subcategory — 2.1/2.3 |
