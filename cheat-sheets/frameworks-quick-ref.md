@@ -23,10 +23,21 @@
 | Minimal | Spam filters, games | None (voluntary codes) |
 **GPAI models:** documentation, copyright policy, training-data summary; systemic-risk GPAI adds evals, incident reporting, cybersecurity.
 **Same tech, different tier:** tier depends on the *use*, not the model.
-**Dates:** in force Aug 2024 → prohibitions Feb 2025 → GPAI Aug 2025 → high-risk phased (check current status; the EU "Digital Omnibus" proposed delays).
+**Dates (as amended by the Digital Omnibus on AI, [Reg. (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), in force 27 Jul 2026):**
+
+| Applies from | What |
+|---|---|
+| 2 Feb 2025 | Prohibited practices (Art. 5) and AI literacy (Art. 4, since softened to "take measures to support" literacy) |
+| 2 Aug 2025 | General-purpose AI model duties |
+| 2 Aug 2026 | Art. 50 transparency. **Not** postponed |
+| 2 Dec 2026 | Two added prohibitions (non-consensual intimate imagery, CSAM); end of the Art. 50(2) marking grace period for generative systems already on the market before 2 Aug 2026 |
+| **2 Dec 2027** | High-risk, stand-alone (Annex III). Was 2 Aug 2026 |
+| **2 Aug 2028** | High-risk, embedded in regulated products (Annex I) |
+
+⚠️ Books and mocks written before July 2026 still give the old high-risk date.
 
 ## MITRE ATLAS
-ATT&CK-style matrix for AI. Tactics include Reconnaissance, Resource Development, Initial Access, **AI/ML Model Access**, Execution, Persistence, Privilege Escalation, Defense Evasion, Credential Access, Discovery, Collection, **AI/ML Attack Staging**, Exfiltration, Impact. Use OWASP for *what's wrong in the app*, ATLAS for *how adversaries operate* — exam likes mapping a finding to **both**.
+ATT&CK-style matrix for AI, **16 tactics** as of release v2026.09: Reconnaissance, Resource Development, Initial Access, **AI Model Access**, Execution, Persistence, Privilege Escalation, Defense Evasion, Credential Access, Discovery, Lateral Movement, Collection, **AI Attack Adaptation** (formerly AI Attack Staging), Command and Control, Exfiltration, Impact. The two in bold are AI-specific. ATLAS updates often, so cite the release you mapped to. Use OWASP for *what's wrong in the app*, ATLAS for *how adversaries operate* — exam likes mapping a finding to **both**.
 
 ## Threat modeling (6.1)
 | Method | Shape | Pick when |

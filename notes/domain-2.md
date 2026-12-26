@@ -45,3 +45,19 @@
 ## 2.7 Education & awareness
 - Skills/gap analysis for AI operators; role-based training (developers, data scientists, executives, end users).
 - Measure effectiveness: phishing-style AI misuse simulations, policy violation trends, shadow-AI reduction, incident reporting rates.
+
+## Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](../resources/community.md) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **Quantifying risk, worked:** SLE = asset value × exposure factor = $500k × 40% = $200k. ALE = SLE × ARO = $200k × 0.25 = **$50k/yr**. A $30k/yr control that cuts ARO to 0.05 leaves ALE at $10k: it saves $40k for $30k, so it is worth $10k/yr. For AI, use ranges and rate harm to people separately. (2.3.1)
+- **Four-fifths rule, worked:** group A selected 60%, group B 42%. 42/60 = **0.70**, below 0.80, so it flags adverse impact. A screen, not proof. (2.2.2)
+- **ISO/IEC 42001 mechanics:** requirements sit in clauses 4–10; the **Statement of Applicability** records which Annex A controls are in or out and why. A certificate covers the *management system*, not any one model's accuracy or fairness. (2.1.1)
+- **Three lines:** own the risk → oversee it → independently assure it. Validators don't build; auditors don't operate. (2.1.5)
+- **SOC 2:** Type I = control design on a date; **Type II** = operating effectiveness over a period. Read the scope, and look for a carved-out model provider. (2.5.1)
+- **US state/city law is moving:** Colorado's 2024 AI Act was repealed before it applied. Its replacement, **SB 26-189**, covers automated decision-making technology from **1 Jan 2027**. NYC Local Law 144 requires bias audits for automated hiring tools. (2.1.1)
+- **Deemed export:** giving controlled technical data to a foreign person counts as an export even if nothing leaves the country. (2.4.1)
+- **Algorithmic disgorgement:** a regulator can order the *model* deleted, not only the unlawfully obtained data. (2.4.3)
+- **Oversight on paper:** an override rate near zero may mean rubber-stamping. Seed known errors to find out. A reviewer blamed for a system they couldn't control is a **moral crumple zone**. (2.6.1)
+- **Concentration risk:** many use cases, or a whole sector, on one provider or model fail together. (2.1.4, 2.2.4)
+- **Training metrics (Kirkpatrick):** reaction → learning → behavior → results. Completion rate shows reach, not effect. (2.7.3)
+- **NIST Cyber AI Profile (IR 8596)** maps AI onto CSF 2.0. Still a preliminary draft when I checked on Dec 26, 2026. (2.1.1)

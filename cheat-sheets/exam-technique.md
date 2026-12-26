@@ -25,7 +25,15 @@
 - Rolling back a compromised model **before** preserving weights, configs, dataset snapshots, logs.
 - Treating agent identity as the user's identity → agents are **non-human identities** with their own scoped, short-lived credentials; carry the user's identity through delegation (on-behalf-of).
 
+## From someone who sat the pilot
+Salai MaragathaMani took it on Dec 24, 2026 and posted about the experience (format only, no items):
+- **The clock was the hard part**: about 67 seconds per question, with little room to second-guess.
+- **Not just a governance exam.** All six domains count, so a GRC background alone won't carry D3–D6.
+- Questions read like typical ISC2 style. Existing AI risk/governance credentials and CISSP helped with the concepts.
+
+**What I take from it:** aim for **60 seconds** an item in mocks. That puts you at item 40 by 0:40, 80 by 1:20, 120 by 2:00, and leaves 20 minutes for a break and slow items. The checkpoints under "Exam day" are the no-slack limit, not the target.
+
 ## Exam day
 - Pearson **Professional** Center (not an authorized test center). Check ID requirements at isc2.org/exams before you go.
 - No accommodations in the pilot. English only.
-- Pace check: item 40 ≈ 45 min, item 80 ≈ 90 min, item 120 ≈ 135 min.
+- Pace check (absolute limit): item 40 ≈ 45 min, item 80 ≈ 90 min, item 120 ≈ 135 min.

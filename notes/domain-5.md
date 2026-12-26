@@ -47,3 +47,21 @@ Tied for heaviest. Classic IR lifecycle (prepare → detect/analyze → contain 
 - BC/DR: map critical AI dependencies (vendor API, GPUs, vector DB), fallback (rules engine, smaller model, human process).
 - Post-incident review, lessons learned, **TTP register** updates (map to ATLAS).
 - Secure decommissioning: unlearning, model termination, credential revocation, data/media sanitization.
+
+## Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](../resources/community.md) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **Two-sided thresholds:** override rate too high = weak model, too low = rubber-stamping. Reject rate too high = over-blocking or attack, too low = a control may be broken. Set both **before** testing. (5.1.3)
+- **Playbook = what and who; runbook = how, step by step.** Tabletop = talk it through; functional = do it in test; full-scale = live simulation. (5.1.4)
+- **Canaries, three kinds:** canary *credential* (its use means theft), canary *query* (known answer, reveals index tampering), canary *deployment* (small traffic share). (5.3.3, 5.3.4, 6.2.4)
+- **You can't re-run the prompt to recreate the evidence.** Output is non-deterministic, so log prompt, retrieved context, model/prompt versions and parameters at the time. (5.2.3)
+- **Early drift signals:** ground truth arrives late, so watch input and output distributions (e.g., population stability index). (5.2.5)
+- **Severity isn't priority.** A "medium" injection in an agent with powerful tools can outrank a "critical" flaw on an isolated host. (5.4.2)
+- **Patches can change model behavior.** Re-run the evaluation suite after framework or driver updates. Virtual patch at the gateway when you can't fix the flaw. (5.4.3)
+- **Stopping an agent, in order:** halt the loop from outside → revoke credentials → stop sub-agents and schedules → make in-flight actions safe → preserve state → quarantine memory. (5.5.4)
+- **Before restarting a suspended pipeline**, validate the data that queued up during the pause. (5.5.4)
+- **Cleaning the data doesn't clean the model.** Learned poison stays in the weights: retrain or restore a checkpoint that predates the compromise. Rebuild adapters and embeddings that descend from it. (5.6.4)
+- **Rebuilding a vector store:** same embedding model and chunking, and restore the **permission metadata**, not only the text. (5.7.1)
+- **Circuit breaker vs kill switch:** automatic, threshold-based, often partial (closed / open / half-open) vs commanded, immediate and independent of the agent. Test both; decide who may press the second. (5.7.2)
+- **RTO** = how fast back; **RPO** = how much data loss; **MTD** = longest survivable outage. AI twist: a model can be *running* but withdrawn because nobody trusts it. (5.7.3)
+- **"The model was tricked" is a proximate cause.** Root cause asks why it had the reach to do harm. (5.6.2)

@@ -14,9 +14,10 @@ Everything on one page: every resource, course, framework, cheat sheet, the stud
 6. [Free primary sources mapped to the outline](#frameworks-free)
 7. [Courses, labs & tools](#courses-labs-tools)
 8. [Study plan](#study-plan)
-9. Cheat sheets: [OWASP version trap](#owasp-llm-top10-versions) · [Frameworks quick reference](#frameworks-quick-ref) · [Exam technique](#exam-technique)
+9. Cheat sheets: [OWASP version trap](#owasp-llm-top10-versions) · [Frameworks quick reference](#frameworks-quick-ref) · [Exam technique](#exam-technique) · [Confusable pairs](#confusable-pairs)
 10. Domain notes: [D1](#domain-1) · [D2](#domain-2) · [D3](#domain-3) · [D4](#domain-4) · [D5](#domain-5) · [D6](#domain-6)
-11. [Community credits](#credits)
+11. [Page map for the CTD study guide](#ctd-page-map): objective → page
+12. [Community credits](#credits)
 
 ---
 
@@ -28,7 +29,7 @@ Everything on one page: every resource, course, framework, cheat sheet, the stud
 | Items | 160 multiple choice, **linear** (no skipping back) |
 | Time | 3 hours max, *including* breaks and info screens (~67 s per item) |
 | Delivery | In person, ISC2-authorized **Pearson Professional Centers** only, English only |
-| Pilot window | Mid-Dec 2026 → Jan 2027 (selected-candidate emails cite Dec 14 – Jan 17, 2027) |
+| Pilot window | Mid-Dec 2026 → **Jan 24, 2027** per [ISC2](https://www.isc2.org/new-ai-certification) (checked Dec 26; earlier candidate emails said Jan 17). ISC2 may shorten or extend it |
 | Cost | Free during the pilot |
 | Results | Pass/fail on the ISC2 Dashboard, 8–12 weeks after the pilot closes; no domain scores |
 | Eligibility | 4 yrs cyber/AI experience (2 in cyber, 1 in ≥2 domains); an active CISSP, ISSAP, ISSEP, ISSMP, CCSP or CSSLP waives it |
@@ -138,6 +139,9 @@ All of these are independent, unofficial, and built from the public outline. Qua
 |---|---|---|---|
 | **AI Security Pilot Exam Study Guide v2.0** — Chatchawarn Jirupathum (20 Nov 2026) | 343 pp; every objective incl. 1.4–1.7; running "HomeWave" case; 21 real-world cases; 264 diagrams; 67 practice Qs; Appendix A framework tables; glossary; **7-day final plan** | [PDF download (author's LinkedIn link)](https://lnkd.in/gB3ED78c) · author: [Chatchawarn Jirupathum](https://www.linkedin.com/in/chatchawarnjirupathum/) | Free for non-commercial study; share only the **unchanged** PDF with credit. Uses **OWASP LLM 2026** numbering ✅ |
 | **Unofficial Study Guide: ISC2 AI Security Certification Pilot Exam** — port502 | Ch 0 intro, Ch 1–6 domains by subsection, Ch 7 flashcard tables, Ch 8 **two full practice exams** (second at CISSP difficulty) | [GitHub PDF](https://github.com/port502/isc2-AI-Cert-Book/blob/main/ISC2_AI_Cert_Unofficial_Book.pdf) | CC BY-SA 4.0 |
+| **ISC2 AI Security Certification Unofficial Study Guide** — Certification Tool and Die, ed. u/mikedn02908 (Dec 2026) | 1,236 PDF pp; a lesson for **every one of the 197 objectives**, each with memorization items, a worked example, exam traps and a **10-question check** (1,970 in all); 100-question Assessment Test weighted like the exam; 33 real incidents; glossary, acronyms, footnoted sources | [Study Aids page](https://www.certificationtoolanddie.com/white-papers-study-aids) (Google Drive folder) · [editor on LinkedIn](https://www.linkedin.com/in/mikedn02908/) | © all rights reserved: get it from the author, don't re-host. AI-written (Claude) from ISC2's reference list, then edited. ⚠️ Uses **OWASP LLM 2025** numbering. My [page map](#ctd-page-map) jumps from objective to page |
+| **ISC2 AI Security Concise Study Guide** — same author (Dec 2026) | 121 pp, 80 sections; only the 91 topics that ISACA's **AAIA / AAISM / AAIR** skip (53) or barely mention (38) | same page | Best fit if you already hold or studied an ISACA AI credential. Companion to the full guide, not a replacement |
+| **Quizlet import file** — same author | 2,117 term/definition pairs, tab-separated, in outline order | same page | Import into Quizlet or Anki for personal use. See the [cross-check notes](#cross-check) for cards to correct |
 | **CLLMSP Official Study Guide & Reference Handbook** — Red Team Leaders (v1.0, 2026) | 26 pp, 9 modules: LLM fundamentals, OWASP LLM, jailbreak taxonomy, governance, privacy/PETs, **MCP security**, agents & vibe coding, AppSec for AI, IAM/vector DB/IR | Course handout (not redistributable) | Good compact read for Domains 4–6. ⚠️ Uses the **2023 (v1.1) OWASP numbering** (e.g., LLM02 = Insecure Output Handling) — *not* the 2026 list. See [cheat-sheets/owasp-llm-top10-versions.md](#owasp-llm-top10-versions) |
 
 ### Video & audio
@@ -156,7 +160,8 @@ All of these are independent, unofficial, and built from the public outline. Qua
 
 ### Suggested combo
 
-- **Read:** one full guide (Jirupathum v2.0 *or* port502) + CLLMSP for MCP/agents.
+- **Read:** one full guide (Jirupathum v2.0 *or* port502) + CLLMSP for MCP/agents. Use the CTD guide as the **look-up reference** for weak objectives; at 1,236 pages it is not a cover-to-cover read this late.
+- **Coming from ISACA AAIA/AAISM/AAIR:** start with the CTD Concise Guide.
 - **Drill:** sebastianmaute flashcards daily + one QuantumBitX or galloway03 160-q timed mock per week.
 - **Listen:** Hub City Learning playlist / audio course during dead time.
 
@@ -209,10 +214,18 @@ Second sweep of GitHub, YouTube and the web. Same rules: unofficial, verify agai
 | [YaqinHei/awesome-MLSecOps](https://github.com/YaqinHei/awesome-MLSecOps) | MLSecOps tools (ModelScan, NB Defense, safetensors audit) |
 | [scadastrangelove/awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) | Tools: agent security, ML supply chain, AI SAST, SOC triage |
 
+### Related ISC2 exam: ISSAP
+
+Not needed for the AI Security pilot, but useful for Domain 4 depth, and an active ISSAP waives the pilot's experience requirement.
+
+| Resource | What you get | Link |
+|---|---|---|
+| **ISC2 ISSAP Unofficial Study Guide (2025 objectives)** — Certification Tool and Die | Per the author: follows the outline effective 1 Aug 2025; 61 lessons over 4 domains (21/22/32/25%); 835 questions incl. a 100-q assessment and a 100-q final; 10 architecture exercises, among them an **identity design for an AI assistant** and what happens when its user leaves; 448-term Quizlet file; about 450 pp. I have not reviewed it | [Study Aids page](https://www.certificationtoolanddie.com/white-papers-study-aids) → ISC2/ISSAP · [direct link](https://lnkd.in/g9VX64um) |
+
 ### Avoid
 
 - `rubybarret656-alt/isc2-ai-security-certification-practice-questions` and similar SEO-style repos titled "exam questions" — thin content, and anything claiming real items would breach the ISC2 NDA.
-- Quizlet/Etsy "ISC2" decks — currently CC/CISSP, not this exam.
+- Quizlet/Etsy "ISC2" decks found by search — mostly CC/CISSP, not this exam. (The CTD import file under Community resources is built for this one.)
 
 <a id="frameworks-free"></a>
 ## Free Primary Sources, Mapped to the Outline
@@ -225,7 +238,7 @@ Read the originals at least once. The exam uses their vocabulary, and the commun
 |---|---|---|---|
 | **OWASP Top 10 for LLM Applications 2026** | 1.5, 6.5 | [genai.owasp.org/llm-top-10](https://genai.owasp.org/llm-top-10/) | All 10 IDs + names + primary controls. **2026 order differs from 2025/2023** → [cheat sheet](#owasp-llm-top10-versions) |
 | **OWASP Top 10 for Agentic Applications (Dec 2025)** + Agentic AI Threats & Mitigations | 1.2, 4.6, 6.1 | [genai.owasp.org](https://genai.owasp.org/) | Goal hijack, tool misuse, identity/privilege abuse, memory/context poisoning, cascading failures, rogue agents |
-| **MITRE ATLAS** | 1.5, 6.1, 6.5 | [atlas.mitre.org](https://atlas.mitre.org/) | Tactic list (ATT&CK-style + ML-specific: ML Model Access, ML Attack Staging), key techniques, case studies |
+| **MITRE ATLAS** | 1.5, 6.1, 6.5 | [atlas.mitre.org](https://atlas.mitre.org/) | Tactic list (ATT&CK-style + two AI-specific: AI Model Access, AI Attack Adaptation, which older material calls *ML/AI Attack Staging*), key techniques, case studies |
 | **NIST AI RMF 1.0 (AI 100-1)** + Playbook | 2.1, 2.3 | [nist.gov AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) · [Playbook](https://airc.nist.gov/airmf-resources/playbook/) | GOVERN / MAP / MEASURE / MANAGE; 7 trustworthy characteristics |
 | **NIST AI 600-1 — Generative AI Profile** | 1.2, 2.3 | [doi.org/10.6028/NIST.AI.600-1](https://doi.org/10.6028/NIST.AI.600-1) | 12 GenAI risk categories (CBRN info, confabulation, data privacy, info integrity, IP, value chain…) |
 | **NIST AI 100-2 E2025 — Adversarial ML taxonomy** | 1.5, 6.1 | [csrc.nist.gov](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) | Official names: evasion, poisoning (availability/targeted/backdoor), privacy attacks (MIA, inversion, extraction), direct/indirect prompt injection, misuse |
@@ -318,7 +331,7 @@ Not required for the exam, but hands-on time makes Domains 4–6 scenarios much 
 <a id="study-plan"></a>
 ## Study Plan
 
-**Window:** appointments Dec 14, 2026 → Jan 17, 2027 (first-come, first-served — book early; seats near holidays go fast).
+**Window:** appointments mid-Dec 2026 → Jan 24, 2027 (extended from Jan 17; first-come, first-served — book early; seats near holidays go fast).
 **Assumed exam date:** ~Jan 12–16, 2027 → about 4½ weeks. Shift weeks if you book earlier.
 **Cadence:** ~1–1.5 h weekdays, 3 h weekend days. Holidays treated as light days.
 
@@ -343,6 +356,7 @@ Not required for the exam, but hands-on time makes Domains 4–6 scenarios much 
 - [ ] Model CIA: extraction, watermark vs fingerprint, signing, pickle/safetensors
 - [ ] NIST AI 100-2 taxonomy (poisoning/privacy sections)
 - [ ] Practice: 50+ D3 questions
+- [ ] CTD **Assessment Test** (100 q, weighted like the exam): do it timed in 1 h 50 min, score each domain separately, and count lucky guesses as wrong
 
 ### Week 3 — Dec 29–Jan 4: Domains 4 & 6 (35%)
 - [ ] D4: NHI identity, delegation (on-behalf-of), RBAC/ABAC/PBAC/JIT, excessive agency, MCP/A2A security, sandboxing, MLOps gates
@@ -354,12 +368,12 @@ Not required for the exam, but hands-on time makes Domains 4–6 scenarios much 
 ### Week 4 — Jan 5–11: Domain 5 (19%) + weak spots
 - [ ] AI IR end to end: walk one **prompt-injection data leak** and one **poisoning** incident through every phase (preserve → contain → eradicate → recover → lessons)
 - [ ] Telemetry/SIEM, kill switches, circuit breakers, vector-store recovery, decommissioning
-- [ ] Re-study every Red/Yellow objective
+- [ ] Re-study every Red/Yellow objective: use the [page map](#ctd-page-map) to read just that lesson, then its 10-question check
 - [ ] **Mock #3** → target ≥ 80% on unseen items
 
 ### Final 3 days
 - [ ] Day −3: Appendix A tables / [frameworks-quick-ref](#frameworks-quick-ref), glossary
-- [ ] Day −2: Weak-spot mode only, light
+- [ ] Day −2: Weak-spot mode only, light; cover the right-hand columns of [confusable pairs](#confusable-pairs) and recall them
 - [ ] Day −1: Exam technique, logistics (route, ID, arrive 30 min early), sleep
 
 ### Score tracker
@@ -403,6 +417,7 @@ Three editions are in circulation, and **study materials mix them**. The outline
 |---|---|
 | Jirupathum Study Guide v2.0 | 2026 ✅ |
 | CLLMSP Handbook v1.0 | 2023 v1.1 ⚠️ |
+| CTD Unofficial Study Guide, Concise Guide and Quizlet file (Dec 2026) | 2025 ⚠️ (one flashcard calls 2025 "current") |
 | Most 2024 books on the ISC2 reference list | 2023 or 2025 ⚠️ |
 
 ---
@@ -448,10 +463,21 @@ Three editions are in circulation, and **study materials mix them**. The outline
 | Minimal | Spam filters, games | None (voluntary codes) |
 **GPAI models:** documentation, copyright policy, training-data summary; systemic-risk GPAI adds evals, incident reporting, cybersecurity.
 **Same tech, different tier:** tier depends on the *use*, not the model.
-**Dates:** in force Aug 2024 → prohibitions Feb 2025 → GPAI Aug 2025 → high-risk phased (check current status; the EU "Digital Omnibus" proposed delays).
+**Dates (as amended by the Digital Omnibus on AI, [Reg. (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), in force 27 Jul 2026):**
+
+| Applies from | What |
+|---|---|
+| 2 Feb 2025 | Prohibited practices (Art. 5) and AI literacy (Art. 4, since softened to "take measures to support" literacy) |
+| 2 Aug 2025 | General-purpose AI model duties |
+| 2 Aug 2026 | Art. 50 transparency. **Not** postponed |
+| 2 Dec 2026 | Two added prohibitions (non-consensual intimate imagery, CSAM); end of the Art. 50(2) marking grace period for generative systems already on the market before 2 Aug 2026 |
+| **2 Dec 2027** | High-risk, stand-alone (Annex III). Was 2 Aug 2026 |
+| **2 Aug 2028** | High-risk, embedded in regulated products (Annex I) |
+
+⚠️ Books and mocks written before July 2026 still give the old high-risk date.
 
 ### MITRE ATLAS
-ATT&CK-style matrix for AI. Tactics include Reconnaissance, Resource Development, Initial Access, **AI/ML Model Access**, Execution, Persistence, Privilege Escalation, Defense Evasion, Credential Access, Discovery, Collection, **AI/ML Attack Staging**, Exfiltration, Impact. Use OWASP for *what's wrong in the app*, ATLAS for *how adversaries operate* — exam likes mapping a finding to **both**.
+ATT&CK-style matrix for AI, **16 tactics** as of release v2026.09: Reconnaissance, Resource Development, Initial Access, **AI Model Access**, Execution, Persistence, Privilege Escalation, Defense Evasion, Credential Access, Discovery, Lateral Movement, Collection, **AI Attack Adaptation** (formerly AI Attack Staging), Command and Control, Exfiltration, Impact. The two in bold are AI-specific. ATLAS updates often, so cite the release you mapped to. Use OWASP for *what's wrong in the app*, ATLAS for *how adversaries operate* — exam likes mapping a finding to **both**.
 
 ### Threat modeling (6.1)
 | Method | Shape | Pick when |
@@ -519,10 +545,111 @@ ATT&CK-style matrix for AI. Tactics include Reconnaissance, Resource Development
 - Rolling back a compromised model **before** preserving weights, configs, dataset snapshots, logs.
 - Treating agent identity as the user's identity → agents are **non-human identities** with their own scoped, short-lived credentials; carry the user's identity through delegation (on-behalf-of).
 
+### From someone who sat the pilot
+Salai MaragathaMani took it on Dec 24, 2026 and posted about the experience (format only, no items):
+- **The clock was the hard part**: about 67 seconds per question, with little room to second-guess.
+- **Not just a governance exam.** All six domains count, so a GRC background alone won't carry D3–D6.
+- Questions read like typical ISC2 style. Existing AI risk/governance credentials and CISSP helped with the concepts.
+
+**What I take from it:** aim for **60 seconds** an item in mocks. That puts you at item 40 by 0:40, 80 by 1:20, 120 by 2:00, and leaves 20 minutes for a break and slow items. The checkpoints under "Exam day" are the no-slack limit, not the target.
+
 ### Exam day
 - Pearson **Professional** Center (not an authorized test center). Check ID requirements at isc2.org/exams before you go.
 - No accommodations in the pilot. English only.
-- Pace check: item 40 ≈ 45 min, item 80 ≈ 90 min, item 120 ≈ 135 min.
+- Pace check (absolute limit): item 40 ≈ 45 min, item 80 ≈ 90 min, item 120 ≈ 135 min.
+
+<a id="confusable-pairs"></a>
+## Confusable Pairs
+
+Terms an ISC2-style distractor will swap on you. Cover the right-hand columns and recall them.
+
+### Attacks
+
+| A | B | Tell them apart by |
+|---|---|---|
+| Prompt injection | Jailbreak | Injection overrides the *application's* instructions; a jailbreak defeats the *model's* safety training |
+| Direct injection | Indirect injection | Typed by the user, or arriving inside content the model reads |
+| Evasion | Poisoning | Input changed at inference, model intact; or training data changed, model altered |
+| Model extraction | Model inversion | Steals the model; or reconstructs its training data |
+| Inversion | Membership inference | "What did the data look like?" or "Was this record in it?" |
+| Label flipping | Clean-label poisoning | Wrong labels; or correct labels on subtly crafted examples |
+| Denial of service | Denial of wallet | Service unavailable; or service up and the bill ruinous |
+| Memory poisoning | One-off injection | Persists into later sessions; or ends with the session |
+
+### Models and measurement
+
+| A | B | Tell them apart by |
+|---|---|---|
+| Model collapse | Mode collapse | Decay over generations of training on AI output; or one GAN producing few output types |
+| Data drift | Concept drift | Inputs changed; or the right answer for the same input changed |
+| Model/behavioral drift | Configuration drift | Behavior shifts statistically; or settings leave the approved baseline |
+| Precision | Recall | Of what I flagged, how much was real; or of what was real, how much I flagged |
+| RAG | Fine-tuning | Changes what the model reads; or changes the weights |
+| Verification | Validation | Built to spec; or fit for the intended use |
+| Explainability | Interpretability | Reasons can be given for an output; or the model itself is understandable |
+
+### Data, privacy and crypto
+
+| A | B | Tell them apart by |
+|---|---|---|
+| Tokenization (NLP) | Tokenization (data protection) | Splits text into units; or swaps a value for a surrogate. A third "token" is an access credential |
+| Anonymized | Pseudonymized | Can't reasonably be re-linked; or can, so still personal data |
+| Provenance | Lineage | Where it came from; or what happened to it since |
+| Provenance | Pedigree | Origin and custody; or what it was derived from (e.g., base model) |
+| Residency | Sovereignty | Where data sits; or whose law governs it. *Localization* = law says it must stay |
+| Controller | Processor | Decides why and how; or acts on instructions. A vendor training on your data for its own ends is no longer just a processor |
+| DPIA | FRIA | GDPR, personal data; or EU AI Act, fundamental rights |
+| BYOK | HYOK | Your key imported into the provider's KMS; or your key never leaves you |
+| Unlearning | Suppression | Influence removed from the model; or output merely filtered |
+| Watermark | Fingerprint | Added on purpose; or measured from what is already there |
+| Hash | Signature | Integrity; or integrity plus who signed |
+
+### Governance and assurance
+
+| A | B | Tell them apart by |
+|---|---|---|
+| Policy | Standard | Intent; or specific measurable requirement. Both mandatory. *Guidelines* are not |
+| Accountable | Responsible | One named person answers for it; or those who do the work |
+| HITL | HOTL | Approves before it takes effect; or supervises and can step in |
+| Override | Intervention | Changes one decision; or stops or restricts the system |
+| Compensating control | Risk acceptance | Another control does the job; or a named owner lives with the risk |
+| ISO/IEC 42001 | ISO/IEC 27001 | AI management system; or information security management system |
+| SOC 2 Type I | Type II | Design on a date; or operation over a period |
+| Model card | AIBOM | What it is for and how well it works; or what it is made of |
+| KPI | KRI | How well a process performs; or early warning that risk is rising |
+
+### Architecture, operations and testing
+
+| A | B | Tell them apart by |
+|---|---|---|
+| MCP | A2A | Agent to tools and data; or agent to agent |
+| PDP | PEP | Decides; or enforces |
+| OAuth 2.0 | OpenID Connect | Authorization; or adds user authentication |
+| RBAC | ABAC | By role; or by attributes of user, resource, action and context |
+| Rate limit | Quota | Per time window; or total over a longer period |
+| Load test | Stress test | Up to expected peak; or beyond it |
+| SIEM | SOAR | Collects, correlates, alerts; or automates the response |
+| Playbook | Runbook | What and who; or exact steps |
+| Vulnerability register | Exposure register | What is weak; or how reachable it is |
+| Rollback | Clean checkpoint | Redeploys an earlier released model; or resumes *training* from a trusted saved state |
+| Circuit breaker | Kill switch | Automatic on a threshold; or commanded and decisive |
+| RTO | RPO | Time to restore; or data you can afford to lose |
+| Canary | Shadow | Real users see it; or nobody does |
+| Vulnerability | Model limitation | An adversary can exploit it to cross a boundary; or it is wrong with nobody attacking |
+| OWASP LLM Top 10 | MITRE ATLAS | What kind of weakness; or how the adversary moves |
+
+<a id="cross-check"></a>
+### Cross-check notes for the CTD guide and flashcards
+
+Dated points to correct as you study. I spot-checked fast-moving facts, not the whole 1,236 pages.
+
+| In the CTD material | Use instead |
+|---|---|
+| OWASP LLM Top 10 is given in its **2025** order (guide pp. 115 and 854). The flashcard "OWASP Top 10 for LLM Applications" calls 2025 current | OWASP published the **2026** edition in August 2026. Learn risks by name, with the [version table](#owasp-llm-top10-versions) |
+| Flashcards tagged LLM05, LLM08 and LLM10 **:2025** | In 2026: Improper Output Handling = LLM10, Vector and Embedding Weaknesses = LLM09, Unbounded Consumption = LLM06 |
+| Flashcard "OWASP LLM 2025 list" includes System Prompt Leakage (07) | Renamed and widened to **Hidden Context Exposure** (LLM08:2026) |
+
+These held up when checked on Dec 26, 2026: the EU AI Act dates after the Digital Omnibus, Colorado SB 26-189, the ATLAS tactic rename, and the pilot window to Jan 24, 2027.
 
 ## Domain notes (click to expand)
 
@@ -578,6 +705,17 @@ Light weight, but its vocabulary is used everywhere else.
 
 **Self-check:** Why is prompt injection architecturally hard? (No trust boundary between instructions and data inside the context window.)
 
+### Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](#community) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **Precision vs recall, worked:** 1,000 events, 20 malicious. The detector flags 40 and 15 are real. Precision = 15/40 = **37.5%**; recall = 15/20 = **75%**; accuracy = (15 + 955)/1,000 = **97%**. A detector that never alerts scores **98%** accuracy, which is why accuracy misleads on rare events. (1.3.4)
+- **Uncertainty:** *aleatoric* = noise in the data itself, can't be trained away; *epistemic* = the model doesn't know enough, better data helps. *Calibration* = stated confidence matches real accuracy. (1.3.1)
+- **Query-only attackers can still optimize.** Evolutionary/genetic search needs only a score back, not gradients, so it suits black-box attacks. (1.1.3)
+- **Package hallucination ("slopsquatting"):** a model invents a dependency name, an attacker registers it. Verify packages before install. (1.3.1, 1.7.1)
+- **k-anonymity's successors:** *l-diversity* requires variety in the sensitive value within each group; *t-closeness* requires each group's distribution to resemble the whole dataset's. (1.4.5)
+- **Training-serving skew:** features computed one way in training and another in production. Looks like drift, but it is a pipeline bug. (1.4.2)
+- **SOC tools read attacker-written text.** An email or log line can carry an injection aimed at your triage assistant. (1.7.3)
+
 </details>
 
 <a id="domain-2"></a>
@@ -629,6 +767,22 @@ Light weight, but its vocabulary is used everywhere else.
 ### 2.7 Education & awareness
 - Skills/gap analysis for AI operators; role-based training (developers, data scientists, executives, end users).
 - Measure effectiveness: phishing-style AI misuse simulations, policy violation trends, shadow-AI reduction, incident reporting rates.
+
+### Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](#community) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **Quantifying risk, worked:** SLE = asset value × exposure factor = $500k × 40% = $200k. ALE = SLE × ARO = $200k × 0.25 = **$50k/yr**. A $30k/yr control that cuts ARO to 0.05 leaves ALE at $10k: it saves $40k for $30k, so it is worth $10k/yr. For AI, use ranges and rate harm to people separately. (2.3.1)
+- **Four-fifths rule, worked:** group A selected 60%, group B 42%. 42/60 = **0.70**, below 0.80, so it flags adverse impact. A screen, not proof. (2.2.2)
+- **ISO/IEC 42001 mechanics:** requirements sit in clauses 4–10; the **Statement of Applicability** records which Annex A controls are in or out and why. A certificate covers the *management system*, not any one model's accuracy or fairness. (2.1.1)
+- **Three lines:** own the risk → oversee it → independently assure it. Validators don't build; auditors don't operate. (2.1.5)
+- **SOC 2:** Type I = control design on a date; **Type II** = operating effectiveness over a period. Read the scope, and look for a carved-out model provider. (2.5.1)
+- **US state/city law is moving:** Colorado's 2024 AI Act was repealed before it applied. Its replacement, **SB 26-189**, covers automated decision-making technology from **1 Jan 2027**. NYC Local Law 144 requires bias audits for automated hiring tools. (2.1.1)
+- **Deemed export:** giving controlled technical data to a foreign person counts as an export even if nothing leaves the country. (2.4.1)
+- **Algorithmic disgorgement:** a regulator can order the *model* deleted, not only the unlawfully obtained data. (2.4.3)
+- **Oversight on paper:** an override rate near zero may mean rubber-stamping. Seed known errors to find out. A reviewer blamed for a system they couldn't control is a **moral crumple zone**. (2.6.1)
+- **Concentration risk:** many use cases, or a whole sector, on one provider or model fail together. (2.1.4, 2.2.4)
+- **Training metrics (Kirkpatrick):** reaction → learning → behavior → results. Completion rate shows reach, not effect. (2.7.3)
+- **NIST Cyber AI Profile (IR 8596)** maps AI onto CSF 2.0. Still a preliminary draft when I checked on Dec 26, 2026. (2.1.1)
 
 </details>
 
@@ -684,6 +838,22 @@ Heaviest domain (tied with D5).
 - Verify vendor authenticity (signatures, hashes, trusted registries).
 - Foundation/pre-trained model risks: hidden backdoors, unknown training data, license restrictions, malicious repos/typosquatting on model hubs.
 
+### Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](#community) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **A clean hash is not a clean dataset.** Hashing proves the bytes didn't change; it says nothing about whether they were poisoned before hashing. Same for a signed model. (3.3.1, 3.6.4)
+- **Verify every time it is read or loaded**, not only at intake, and **fail closed**. Keep reference hashes where someone who can alter the file can't alter them. (3.3.4, 3.6.4)
+- **Finding backdoors:** normal accuracy tests pass. Look for activation clustering, trigger reconstruction, fine-pruning and a trusted holdout set. (3.3.2)
+- **Label integrity:** named annotator accounts, overlap between annotators, hidden known-answer items, and alerts when one annotator's distribution drifts from the rest. (3.3.3)
+- **Synthetic data test:** train on synthetic, **test on real** (TSTR). More faithful data also leaks more. (3.3.5)
+- **Posture tools:** DSPM = where sensitive data is and who can reach it; CSPM = cloud configuration; AI-SPM = models, pipelines and AI services; DLP = stops data moving. (3.4.1)
+- **Envelope encryption:** a data key (DEK) encrypts the data, a key-encryption key (KEK) in the KMS wraps the DEK. **BYOK** still places your key in the provider's KMS; **HYOK** keeps it out. (3.4.4)
+- **Sanitization levels:** Clear → Purge → Destroy. Flash defeats overwriting (wear leveling) and degaussing (not magnetic). Crypto-erase works only if data was encrypted from the first write and *every* key copy is gone. (3.4.6)
+- **Erasure ladder for models:** retrain > exact unlearning (e.g., sharded training) > approximate unlearning > output suppression. Suppression hides data; it does not remove it. (3.2.4, 4.3.5)
+- **Privacy-preserving logs:** metadata by default, content briefly and for a stated purpose. Use a **keyed** hash (HMAC): a plain hash of a phone number is easy to guess. (3.5.6)
+- **Regime quick check:** GDPR = law, 72-hour notice to the authority; HIPAA = US sector law, BAA before a vendor touches PHI; PCI DSS = contractual standard, not a statute. (3.2.3)
+- **Rollback fails quietly** if you restore the model but not its matching prompt, index, adapter or tokenizer. (3.5.4)
+
 </details>
 
 <a id="domain-4"></a>
@@ -737,6 +907,23 @@ Defense-in-depth order for an LLM app (outer → inner): network → authN/authZ
 - Provision/deprovision with the agent/model lifecycle; orphaned API keys are a top risk.
 - Periodic access reviews; **ISPM** (identity security posture management).
 - Audit utilization: token accounting, rate-limit hits, session timeouts.
+
+### Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](#community) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **Three ways an agent can act for a user:** *impersonation* (uses the user's credential, agent invisible), *shared service account* (user invisible, confused-deputy risk), **delegation** (token names both). Pick delegation. (4.5.2)
+- **Effective rights = user's rights ∩ agent's role**, and authority should only shrink at each hop (*attenuation*), with a depth limit. (4.6.1, 4.6.4)
+- **MCP/tool threats by name:** *tool poisoning* (hidden instructions in a description), *rug pull* (tool changes after approval), *shadowing* (malicious tool imitates a real one), *token passthrough* (forwarding the user's token downstream). Pin, re-verify, and exchange tokens rather than forward them. (4.1.5)
+- **JWT checks:** signature and algorithm, issuer, audience, expiry, scope. JWTs are hard to revoke, so keep them short-lived. DPoP or mTLS binding makes a stolen token useless on its own. (4.5.3)
+- **PDP decides, PEP enforces.** Neither is the model. (1.5.1, 4.6.2)
+- **Secret zero:** the first credential needed to fetch all others. Workload identity (SPIFFE, cloud federation) removes it. (4.5.5)
+- **Two LLM filters are not two independent layers.** They fail for the same reasons; put a deterministic check behind them. (4.1.1)
+- **GPU sharing, weakest to strongest isolation:** time-slicing → hardware partition (MIG) → whole-GPU passthrough → dedicated host. Clear accelerator memory between tenants. (4.2.4)
+- **Load vs stress:** load = expected and peak volume; stress = past the limit, to see *how* it fails. Classic bad failures: guardrail timeout → allow, context overflow → system prompt dropped. (4.4.3, 4.4.4)
+- **Pipeline integrity:** ephemeral build runners, pinned dependencies, provenance attestation (SLSA), signature check at admission. Promote the tested artifact; don't rebuild it. (4.3.1)
+- **Non-human identities have no HR events.** Give each an owner and an expiry; deprovision keys, refresh tokens, OAuth grants, memory and schedules together. (4.7.2)
+- **Access review vs ISPM vs ITDR:** periodic human attestation / continuous posture / live threat detection. (4.7.3)
+- **Facility terms:** N+1 = one spare, 2N = full duplicate; pre-action sprinklers need detection *and* head activation. People outrank equipment. (4.2.5)
 
 </details>
 
@@ -792,6 +979,24 @@ Tied for heaviest. Classic IR lifecycle (prepare → detect/analyze → contain 
 - Post-incident review, lessons learned, **TTP register** updates (map to ATLAS).
 - Secure decommissioning: unlearning, model termination, credential revocation, data/media sanitization.
 
+### Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](#community) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **Two-sided thresholds:** override rate too high = weak model, too low = rubber-stamping. Reject rate too high = over-blocking or attack, too low = a control may be broken. Set both **before** testing. (5.1.3)
+- **Playbook = what and who; runbook = how, step by step.** Tabletop = talk it through; functional = do it in test; full-scale = live simulation. (5.1.4)
+- **Canaries, three kinds:** canary *credential* (its use means theft), canary *query* (known answer, reveals index tampering), canary *deployment* (small traffic share). (5.3.3, 5.3.4, 6.2.4)
+- **You can't re-run the prompt to recreate the evidence.** Output is non-deterministic, so log prompt, retrieved context, model/prompt versions and parameters at the time. (5.2.3)
+- **Early drift signals:** ground truth arrives late, so watch input and output distributions (e.g., population stability index). (5.2.5)
+- **Severity isn't priority.** A "medium" injection in an agent with powerful tools can outrank a "critical" flaw on an isolated host. (5.4.2)
+- **Patches can change model behavior.** Re-run the evaluation suite after framework or driver updates. Virtual patch at the gateway when you can't fix the flaw. (5.4.3)
+- **Stopping an agent, in order:** halt the loop from outside → revoke credentials → stop sub-agents and schedules → make in-flight actions safe → preserve state → quarantine memory. (5.5.4)
+- **Before restarting a suspended pipeline**, validate the data that queued up during the pause. (5.5.4)
+- **Cleaning the data doesn't clean the model.** Learned poison stays in the weights: retrain or restore a checkpoint that predates the compromise. Rebuild adapters and embeddings that descend from it. (5.6.4)
+- **Rebuilding a vector store:** same embedding model and chunking, and restore the **permission metadata**, not only the text. (5.7.1)
+- **Circuit breaker vs kill switch:** automatic, threshold-based, often partial (closed / open / half-open) vs commanded, immediate and independent of the agent. Test both; decide who may press the second. (5.7.2)
+- **RTO** = how fast back; **RPO** = how much data loss; **MTD** = longest survivable outage. AI twist: a model can be *running* but withdrawn because nobody trusts it. (5.7.3)
+- **"The model was tricked" is a proximate cause.** Root cause asks why it had the reach to do harm. (5.6.2)
+
 </details>
 
 <a id="domain-6"></a>
@@ -838,9 +1043,266 @@ Tied for heaviest. Classic IR lifecycle (prepare → detect/analyze → contain 
 ### Lab tie-in (VAPT mindset)
 Existing pentest methodology (PTES/OWASP WSTG) carries over; add: prompt-level attack libraries, success-rate reporting for probabilistic behavior, and model/dataset artifacts as in-scope assets.
 
+### Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](#community) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **STRIDE ↔ property:** Spoofing–authenticity, Tampering–integrity, Repudiation–non-repudiation, Information disclosure–confidentiality, DoS–availability, Elevation–authorization. DREAD *rates* threats; it doesn't find them. (6.1.1)
+- **PASTA in order:** objectives → scope → decomposition → threats → vulnerabilities → attack modeling → risk and impact. (6.1.1)
+- **Insiders:** malicious, negligent (the most common), compromised, and now non-human. (6.1.2)
+- **Availability by name:** *sponge examples* maximize compute per request; *LLMjacking* sells access to a victim's hosted models using stolen cloud keys; deliberately tripping guardrails or kill switches is also a DoS. Limit tokens and spend, not just requests. (6.1.5)
+- **Untrusted content + sensitive data + a way to send or act** in one context = the dangerous combination. Remove any one. (6.1.4)
+- **Rollouts:** canary = real users, small share; shadow = copied traffic, outputs not served; blue-green = instant full switch; A/B = an experiment, not a safety control. (6.2.4)
+- **Roll back the whole release set** (model, prompt, index, guardrails, tools). Unrestricted rollback also enables a **downgrade attack**. (6.2.4)
+- **New embedding model → re-embed everything.** Vectors from different models can't be compared. (6.2.3)
+- **Pin by hash, not name.** A model-hub name can be deleted and re-registered by someone else. (6.3.3)
+- **Hash = unchanged. Signature = unchanged and from whom. Neither = safe.** (6.3.3)
+- **Before testing a hosted model**, check the provider's testing policy; stub agent tools so a successful attack has no real effect. (6.4.1)
+- **How many tries is enough?** An attack that works 5% of the time needs about **59** attempts for a 95% chance of seeing it once. Zero hits in *n* tries only bounds the true rate at roughly **3/n**. Retest fixes with enough runs, plus variants of the original attack. (6.4.2, 6.6.4)
+- **Say which layer held or failed** (model, guardrail, policy, tool permission). It decides who fixes it. (6.4.2, 6.5.1)
+- **A framework label isn't a severity.** Record the framework *edition* with every mapping. (6.5.3)
+
 </details>
 
 ---
+
+<a id="ctd-page-map"></a>
+## Page map: CTD Unofficial Study Guide
+
+<details>
+<summary><b>All 197 objectives → lesson, 10-question check and answer pages</b></summary>
+
+Got a question wrong in a mock? Find the objective here and go straight to the lesson, its 10-question check and the answers.
+
+Covers the *ISC2 AI Security Certification Unofficial Study Guide* (Certification Tool and Die, December 2026, 1,236 PDF pages). Page numbers are the ones **printed on the page**; for the page box in a PDF reader, **add 34**. Page numbers will shift if the author publishes a new edition. The guide itself is not in this repo: see [Community resources](#community) for where to get it.
+
+### Domain 1: AI Concepts & Security Fundamentals
+
+| Obj. | Topic | Lesson | 10-Q check | Answers |
+|---|---|---|---|---|
+| 1.1.1 | AI types, evolution, and the broader AI ecosystem | 2 | 5 | 898 |
+| 1.1.2 | ML paradigms | 6 | 9 | 898 |
+| 1.1.3 | Deep learning and evolutionary computation | 10 | 13 | 899 |
+| 1.1.4 | Neural networks | 14 | 17 | 900 |
+| 1.1.5 | AI hardware infrastructure | 18 | 21 | 901 |
+| 1.2.1 | GenAI, language, and multi-modal models | 23 | 26 | 902 |
+| 1.2.2 | Prompt engineering concepts | 27 | 29 | 903 |
+| 1.2.3 | Retrieval-Augmented Generation (RAG) | 30 | 33 | 904 |
+| 1.2.4 | Model fine-tuning techniques | 35 | 37 | 905 |
+| 1.2.5 | Autonomous systems, agents, and Agentic AI | 39 | 42 | 906 |
+| 1.2.6 | Natural Language Processing (NLP) building blocks | 43 | 45 | 907 |
+| 1.2.7 | Embeddings and context windows | 46 | 49 | 907 |
+| 1.2.8 | Token management | 50 | 52 | 908 |
+| 1.2.9 | Vector databases | 53 | 56 | 909 |
+| 1.3.1 | Model reliability limitations | 58 | 61 | 910 |
+| 1.3.2 | Lifecycle degradation | 62 | 65 | 911 |
+| 1.3.3 | Model collapse | 66 | 68 | 912 |
+| 1.3.4 | Standard evaluation metrics and benchmarks | 69 | 73 | 913 |
+| 1.3.5 | Operational modes | 74 | 77 | 914 |
+| 1.4.1 | Data types and collection parameters | 79 | 82 | 915 |
+| 1.4.2 | Data lifecycle stages | 83 | 86 | 916 |
+| 1.4.3 | Data quality standards | 87 | 90 | 916 |
+| 1.4.4 | Data provenance | 91 | 94 | 917 |
+| 1.4.5 | Privacy preservation techniques | 95 | 99 | 918 |
+| 1.5.1 | Zero Trust (ZT) principles in AI | 101 | 104 | 919 |
+| 1.5.2 | Adversarial threats | 105 | 109 | 920 |
+| 1.5.3 | Model inversion and data poisoning | 110 | 114 | 921 |
+| 1.5.4 | Common AI threat frameworks | 115 | 119 | 922 |
+| 1.6.1 | Large Language Model (LLM) guardrails | 121 | 124 | 923 |
+| 1.6.2 | Responsible AI principles | 125 | 129 | 924 |
+| 1.6.3 | Model verification techniques | 130 | 134 | 925 |
+| 1.6.4 | Isolation techniques for AI environments | 135 | 139 | 925 |
+| 1.7.1 | AI deployments in business workflows and software development | 141 | 144 | 926 |
+| 1.7.2 | Industry-specific use cases | 146 | 149 | 927 |
+| 1.7.3 | AI for security operations | 151 | 154 | 928 |
+
+### Domain 2: AI Governance, Ethics, Risk & Compliance
+
+| Obj. | Topic | Lesson | 10-Q check | Answers |
+|---|---|---|---|---|
+| 2.1.1 | Core AI regulations and standards | 157 | 163 | 929 |
+| 2.1.2 | Differences between AI governance and traditional Information Technology (IT) governance | 165 | 167 | 930 |
+| 2.1.3 | AI policies, standards, and procedures | 168 | 171 | 931 |
+| 2.1.4 | Centralized AI use-case inventories | 172 | 174 | 932 |
+| 2.1.5 | Organizational roles | 175 | 178 | 933 |
+| 2.2.1 | Core Responsible AI principles | 180 | 183 | 933 |
+| 2.2.2 | Algorithmic bias mitigation and fairness across protected groups | 184 | 187 | 934 |
+| 2.2.3 | AI transparency and explainability | 188 | 191 | 935 |
+| 2.2.4 | Systemic impacts, sustainability, and societal tradeoffs of AI deployments | 192 | 195 | 936 |
+| 2.3.1 | AI-specific risk quantification and mapping | 197 | 200 | 937 |
+| 2.3.2 | Impact assessments | 201 | 204 | 938 |
+| 2.3.3 | Use-case risk tiers based on human impact and technical complexity | 206 | 208 | 939 |
+| 2.3.4 | Risk treatments for AI components | 209 | 212 | 939 |
+| 2.3.5 | Reassessment triggers | 213 | 216 | 940 |
+| 2.4.1 | Regulated and sensitive data types | 218 | 221 | 941 |
+| 2.4.2 | IP, copyright compliance, and fair use of training data | 222 | 225 | 942 |
+| 2.4.3 | Risks of data derivation and regulatory contamination | 226 | 229 | 943 |
+| 2.4.4 | Data retention and deletion management | 230 | 233 | 944 |
+| 2.4.5 | Consent mechanisms for data collection and public data usage | 234 | 237 | 944 |
+| 2.5.1 | Third-party AI due diligence and provider security controls | 239 | 242 | 945 |
+| 2.5.2 | Procurement controls, security Service-Level Agreements (SLA), and incident notification rights | 243 | 246 | 946 |
+| 2.5.3 | AI component dependency tracking | 247 | 250 | 947 |
+| 2.5.4 | Shared responsibility models | 251 | 254 | 948 |
+| 2.5.5 | Data center security considerations | 255 | 258 | 949 |
+| 2.6.1 | Human-in-the-Loop (HITL) and Human-on-the-Loop (HOTL) oversight | 260 | 263 | 950 |
+| 2.6.2 | Intervention, override, and sign-off authorities | 264 | 267 | 951 |
+| 2.6.3 | Shadow AI detection and management | 268 | 271 | 951 |
+| 2.6.4 | Governance artifacts | 272 | 275 | 952 |
+| 2.6.5 | AI interaction labeling | 276 | 279 | 953 |
+| 2.6.6 | Internal and external audits for compliance, bias, drift, and business outcomes | 280 | 283 | 954 |
+| 2.7.1 | Skills assessments and gap analyses for AI operator competence | 285 | 288 | 955 |
+| 2.7.2 | Role-based AI security and ethics training programs | 289 | 292 | 956 |
+| 2.7.3 | Metrics for training program effectiveness and risk-aware culture | 293 | 296 | 957 |
+
+### Domain 3: AI Data Management, Privacy & Model Security
+
+| Obj. | Topic | Lesson | 10-Q check | Answers |
+|---|---|---|---|---|
+| 3.1.1 | Data ownership roles | 299 | 301 | 957 |
+| 3.1.2 | Data sovereignty and cross-border residency requirements | 302 | 305 | 958 |
+| 3.1.3 | Data classification, tagging, and sensitive data impact assessments | 306 | 309 | 959 |
+| 3.1.4 | Data provenance, lineage, and sourcing | 310 | 312 | 960 |
+| 3.1.5 | Chain-of-custody controls | 313 | 316 | 961 |
+| 3.1.6 | AI data lifecycle | 317 | 320 | 962 |
+| 3.2.1 | Privacy by Design principles | 322 | 325 | 963 |
+| 3.2.2 | Data protection techniques | 326 | 329 | 964 |
+| 3.2.3 | Global privacy regulations | 330 | 333 | 965 |
+| 3.2.4 | AI-specific privacy challenges | 334 | 337 | 966 |
+| 3.3.1 | Training data integrity | 339 | 341 | 966 |
+| 3.3.2 | Mitigation of data poisoning, backdoors, and extraction threats | 342 | 345 | 967 |
+| 3.3.3 | Protection against unauthorized label modification and malicious datasets | 346 | 349 | 968 |
+| 3.3.4 | Dataset tampering and versioning | 350 | 353 | 969 |
+| 3.3.5 | Recursive training data security and synthetic data trustworthiness | 354 | 357 | 970 |
+| 3.4.1 | Data Security Posture Management (DSPM) | 359 | 362 | 971 |
+| 3.4.2 | Data Loss Prevention (DLP) and semantic filtering on AI inputs/outputs | 363 | 366 | 972 |
+| 3.4.3 | Encryption for data states | 367 | 370 | 973 |
+| 3.4.4 | Key management lifecycle | 371 | 374 | 974 |
+| 3.4.5 | Purpose-based and restricted data access controls | 376 | 379 | 975 |
+| 3.4.6 | Media sanitization on high-density AI storage | 380 | 384 | 976 |
+| 3.5.1 | Model governance | 386 | 389 | 977 |
+| 3.5.2 | Model documentation and approved model registries | 390 | 393 | 978 |
+| 3.5.3 | Model deployment pipeline security | 394 | 397 | 979 |
+| 3.5.4 | Input/output sanitization, updates, and rollback procedures | 398 | 401 | 979 |
+| 3.5.5 | Security lifecycle monitoring | 402 | 405 | 980 |
+| 3.5.6 | Privacy-preserving audit trails for AI data events | 406 | 409 | 981 |
+| 3.6.1 | Model confidentiality | 411 | 414 | 982 |
+| 3.6.2 | Model extraction prevention | 415 | 418 | 983 |
+| 3.6.3 | Model watermarking and fingerprinting | 419 | 422 | 984 |
+| 3.6.4 | Model integrity | 423 | 426 | 985 |
+| 3.6.5 | Model availability controls | 427 | 430 | 986 |
+| 3.7.1 | Supply chain risk assessments for third-party, open, and public datasets | 432 | 435 | 987 |
+| 3.7.2 | Provenance and authenticity verification for third-party vendors | 436 | 438 | 988 |
+| 3.7.3 | Risks associated with foundation and pre-trained models | 439 | 442 | 989 |
+
+### Domain 4: Secure AI Architecture, Engineering & IAM
+
+| Obj. | Topic | Lesson | 10-Q check | Answers |
+|---|---|---|---|---|
+| 4.1.1 | AI-specific security strategies | 445 | 448 | 989 |
+| 4.1.2 | AI threat modeling across architectural components | 449 | 453 | 990 |
+| 4.1.3 | Architectural trade-offs | 454 | 457 | 991 |
+| 4.1.4 | Build vs. buy evaluations | 458 | 461 | 992 |
+| 4.1.5 | Secure integration for tools, Application Programming Interfaces (API), and plugins | 462 | 465 | 993 |
+| 4.2.1 | Hardening of cloud, on-premises, and hybrid AI deployments | 467 | 470 | 994 |
+| 4.2.2 | Isolation and sandboxing for AI training and inference workloads | 471 | 475 | 995 |
+| 4.2.3 | Availability controls against resource exhaustion | 476 | 479 | 996 |
+| 4.2.4 | Isolated accelerator capacity | 480 | 483 | 997 |
+| 4.2.5 | Physical and environmental security | 484 | 487 | 998 |
+| 4.3.1 | Secure CI/CD and model deployment pipelines | 489 | 493 | 999 |
+| 4.3.2 | Integrity and confidentiality controls for data ingestion and transformation | 494 | 497 | 999 |
+| 4.3.3 | Lineage tracking for fine-tuning | 499 | 501 | 1000 |
+| 4.3.4 | Validation checkpoints and pipeline gating patterns | 503 | 505 | 1001 |
+| 4.3.5 | Data unlearning capabilities for trained artifacts | 506 | 509 | 1002 |
+| 4.4.1 | AI input/output handling | 511 | 515 | 1003 |
+| 4.4.2 | Architectural guardrails for autonomous AI behavior | 516 | 519 | 1004 |
+| 4.4.3 | Functional, performance, and load testing | 520 | 523 | 1005 |
+| 4.4.4 | Stress testing and exception handling validation | 524 | 527 | 1006 |
+| 4.5.1 | Classification of human vs. non-human identities | 529 | 532 | 1007 |
+| 4.5.2 | Identity architectures for non-repudiation and verified accountability | 533 | 536 | 1008 |
+| 4.5.3 | Machine-to-Machine (M2M) authentication protocols and API tokens | 537 | 541 | 1009 |
+| 4.5.4 | Federated identities, Multi-Factor Authentication (MFA), and Single Sign-On (SSO) | 543 | 545 | 1009 |
+| 4.5.5 | Secrets and key management for AI platforms | 546 | 550 | 1010 |
+| 4.6.1 | Principle of Least Privilege (PoLP) and Separation of Duties (SoD) across AI models and agentic workflows | 552 | 555 | 1011 |
+| 4.6.2 | Authorization methodologies and Just-in-Time (JIT) access | 556 | 560 | 1012 |
+| 4.6.3 | Execution boundaries and API scope limitations | 561 | 564 | 1013 |
+| 4.6.4 | Prevention of excessive agency, over-delegation, and lateral movement by autonomous Agents | 565 | 569 | 1014 |
+| 4.7.1 | AI identity inventories | 571 | 574 | 1015 |
+| 4.7.2 | Provisioning and deprovisioning transitions | 575 | 578 | 1016 |
+| 4.7.3 | Periodic access reviews and Identity Security Posture Management (ISPM) | 579 | 582 | 1017 |
+| 4.7.4 | Audit of AI resource utilization | 584 | 587 | 1018 |
+
+### Domain 5: Secure AI Operations & Incident Response
+
+| Obj. | Topic | Lesson | 10-Q check | Answers |
+|---|---|---|---|---|
+| 5.1.1 | Core security principles in AI operations | 590 | 592 | 1019 |
+| 5.1.2 | AI operational roles and responsibilities | 593 | 596 | 1020 |
+| 5.1.3 | Release requirements | 597 | 600 | 1020 |
+| 5.1.4 | Operational playbooks, runbooks, and tabletop simulations | 601 | 604 | 1021 |
+| 5.1.5 | Configuration Management (CM), automated model updates, and configuration drift tracking | 605 | 608 | 1022 |
+| 5.2.1 | AI telemetry data | 610 | 613 | 1023 |
+| 5.2.2 | AI event correlation across Security Information and Event Management (SIEM), Security Orchestration, Automation and Response (SOAR), and threat intelligence pipelines | 615 | 619 | 1024 |
+| 5.2.3 | Log integrity and evidence documentation | 620 | 623 | 1025 |
+| 5.2.4 | Privacy-preserving telemetry masking | 625 | 628 | 1026 |
+| 5.2.5 | Real-time monitoring of AI behavior, performance drift, and agent actions | 629 | 633 | 1027 |
+| 5.3.1 | Runtime threat detection | 635 | 638 | 1028 |
+| 5.3.2 | AI access and agency misuse | 639 | 642 | 1029 |
+| 5.3.3 | Secret exposure and tool execution anomalies | 644 | 647 | 1030 |
+| 5.3.4 | AI asset and lifecycle integrity | 648 | 652 | 1030 |
+| 5.3.5 | AI-driven security operations | 653 | 656 | 1031 |
+| 5.4.1 | Model vulnerability and exposure registers | 658 | 661 | 1032 |
+| 5.4.2 | Context and consequence prioritization | 662 | 665 | 1033 |
+| 5.4.3 | Patch management for AI pipelines, dependencies, and open-source components | 666 | 669 | 1034 |
+| 5.4.4 | Compensating controls and strict usage restrictions for legacy models | 670 | 673 | 1035 |
+| 5.4.5 | Continuous AI security reviews and posture assurance metrics | 675 | 678 | 1036 |
+| 5.5.1 | AI-specific triage taxonomy | 680 | 683 | 1037 |
+| 5.5.2 | Multi-disciplinary escalation paths | 685 | 688 | 1038 |
+| 5.5.3 | AI-specific containment actions | 689 | 693 | 1039 |
+| 5.5.4 | Pipeline suspension and agent termination | 694 | 697 | 1040 |
+| 5.5.5 | Preservation of investigative artifacts | 699 | 702 | 1041 |
+| 5.6.1 | Attack kill chain reconstruction | 705 | 708 | 1042 |
+| 5.6.2 | Root Cause Analysis (RCA), forensics, and timeline tracking | 710 | 713 | 1042 |
+| 5.6.3 | Threat actor attribution | 714 | 717 | 1043 |
+| 5.6.4 | Threat eradication | 719 | 722 | 1044 |
+| 5.6.5 | Safety regression testing prior to production reintroduction | 723 | 726 | 1045 |
+| 5.7.1 | Recovery strategies | 728 | 731 | 1046 |
+| 5.7.2 | AI circuit breakers and kill switches | 733 | 736 | 1047 |
+| 5.7.3 | Business Continuity and Disaster Recovery (BC/DR) plans and critical AI dependency Mapping | 737 | 741 | 1048 |
+| 5.7.4 | Post-incident reviews, lessons learned, and Tactics, Techniques, and Procedures (TTP) register updates | 742 | 745 | 1049 |
+| 5.7.5 | Secure decommissioning, disposal, and remediation | 747 | 750 | 1050 |
+
+### Domain 6: AI Threats, Testing & Lifecycle Management
+
+| Obj. | Topic | Lesson | 10-Q check | Answers |
+|---|---|---|---|---|
+| 6.1.1 | Threat modeling methodologies for AI/ML pipelines | 753 | 757 | 1051 |
+| 6.1.2 | AI threat actors, objectives, and insider threats | 759 | 762 | 1052 |
+| 6.1.3 | Adversarial ML attacks | 763 | 768 | 1053 |
+| 6.1.4 | Threats specific to GenAI, RAG, agentic workflows, and multimodal systems | 769 | 774 | 1054 |
+| 6.1.5 | Availability attacks | 775 | 779 | 1054 |
+| 6.2.1 | Security integration across the AI/ML pipeline and CI/CD environments | 781 | 784 | 1055 |
+| 6.2.2 | Environmental control adaptations | 786 | 790 | 1056 |
+| 6.2.3 | AI-specific change management | 791 | 795 | 1057 |
+| 6.2.4 | Staged rollouts and rollback procedures | 796 | 800 | 1058 |
+| 6.3.1 | Third-party vendor risks, certifications, and assessment reports | 802 | 806 | 1059 |
+| 6.3.2 | AI acquisition practices, data ownership, licensing, and legal/regulatory considerations | 807 | 811 | 1060 |
+| 6.3.3 | Pedigree and provenance verification | 812 | 816 | 1061 |
+| 6.3.4 | AI Bill of Materials (AI-BOM) for hardware, software, and data dependencies | 817 | 821 | 1062 |
+| 6.4.1 | Scope, objectives, and test scenarios for AI security assessments | 823 | 827 | 1063 |
+| 6.4.2 | Adversarial testing targeting GenAI, RAG, and Agentic AI architectures | 828 | 831 | 1063 |
+| 6.4.3 | AI red teaming methodologies | 833 | 837 | 1064 |
+| 6.4.4 | AI-assisted security tools for evaluating AI controls and novel attack paths | 838 | 842 | 1065 |
+| 6.5.1 | Triage of assessment findings | 844 | 847 | 1066 |
+| 6.5.2 | Differentiation between security vulnerabilities and model limitations | 849 | 852 | 1067 |
+| 6.5.3 | Correlation of findings against industry frameworks | 854 | 857 | 1068 |
+| 6.5.4 | Documentation of evidence and reproducibility steps | 858 | 861 | 1069 |
+| 6.5.5 | Risk communication strategies for stakeholders | 863 | 866 | 1070 |
+| 6.6.1 | Targeted mitigations | 869 | 873 | 1071 |
+| 6.6.2 | Filtering, sandboxing, rate limiting, and watermarking | 874 | 878 | 1071 |
+| 6.6.3 | Mitigation prioritization based on risk feasibility and business context | 879 | 883 | 1072 |
+| 6.6.4 | Mitigation validation via regression testing | 884 | 888 | 1073 |
+| 6.6.5 | Continuous monitoring for residual risks | 889 | 892 | 1074 |
+
+</details>
 
 <a id="credits"></a>
 ## Community credits
@@ -861,6 +1323,8 @@ This hub links to free work that other people built and shared. Full credit to t
 | [Dr. Mel Fenner](https://drmelfenner.com/ai-security-study-guide/) | Free-first study guide and per-domain notes |
 | [Movaci](https://aisec.movaci.study/) | Free study app, 447 explained questions, pilot-format exam |
 | [Hub City Learning](https://www.youtube.com/@HubCityLearning) · Cert Espresso | Free YouTube courses covering the full outline |
+| Certification Tool and Die ([u/mikedn02908](https://www.linkedin.com/in/mikedn02908/)) | Unofficial Study Guide, Concise Guide and Quizlet file for AI Security, plus the ISSAP guide · [site](https://www.certificationtoolanddie.com/) |
+| Salai MaragathaMani | Shared first-hand pilot timing advice on LinkedIn (no exam content) |
 | Red Team Leaders | CLLMSP handbook (not redistributable; not included here) |
 
 Missing someone? Open an issue and I'll add you.

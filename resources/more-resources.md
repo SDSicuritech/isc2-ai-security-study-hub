@@ -46,7 +46,15 @@ Second sweep of GitHub, YouTube and the web. Same rules: unofficial, verify agai
 | [YaqinHei/awesome-MLSecOps](https://github.com/YaqinHei/awesome-MLSecOps) | MLSecOps tools (ModelScan, NB Defense, safetensors audit) |
 | [scadastrangelove/awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) | Tools: agent security, ML supply chain, AI SAST, SOC triage |
 
+## Related ISC2 exam: ISSAP
+
+Not needed for the AI Security pilot, but useful for Domain 4 depth, and an active ISSAP waives the pilot's experience requirement.
+
+| Resource | What you get | Link |
+|---|---|---|
+| **ISC2 ISSAP Unofficial Study Guide (2025 objectives)** — Certification Tool and Die | Per the author: follows the outline effective 1 Aug 2025; 61 lessons over 4 domains (21/22/32/25%); 835 questions incl. a 100-q assessment and a 100-q final; 10 architecture exercises, among them an **identity design for an AI assistant** and what happens when its user leaves; 448-term Quizlet file; about 450 pp. I have not reviewed it | [Study Aids page](https://www.certificationtoolanddie.com/white-papers-study-aids) → ISC2/ISSAP · [direct link](https://lnkd.in/g9VX64um) |
+
 ## Avoid
 
 - `rubybarret656-alt/isc2-ai-security-certification-practice-questions` and similar SEO-style repos titled "exam questions" — thin content, and anything claiming real items would breach the ISC2 NDA.
-- Quizlet/Etsy "ISC2" decks — currently CC/CISSP, not this exam.
+- Quizlet/Etsy "ISC2" decks found by search — mostly CC/CISSP, not this exam. (The CTD import file under Community resources is built for this one.)

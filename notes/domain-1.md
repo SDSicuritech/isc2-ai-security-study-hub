@@ -47,3 +47,14 @@ Light weight, but its vocabulary is used everywhere else.
 - **AI for SecOps:** alert triage, UEBA, threat intel summarization, vuln prioritization, SOAR automation — with HITL for containment actions.
 
 **Self-check:** Why is prompt injection architecturally hard? (No trust boundary between instructions and data inside the context window.)
+
+## Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](../resources/community.md) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **Precision vs recall, worked:** 1,000 events, 20 malicious. The detector flags 40 and 15 are real. Precision = 15/40 = **37.5%**; recall = 15/20 = **75%**; accuracy = (15 + 955)/1,000 = **97%**. A detector that never alerts scores **98%** accuracy, which is why accuracy misleads on rare events. (1.3.4)
+- **Uncertainty:** *aleatoric* = noise in the data itself, can't be trained away; *epistemic* = the model doesn't know enough, better data helps. *Calibration* = stated confidence matches real accuracy. (1.3.1)
+- **Query-only attackers can still optimize.** Evolutionary/genetic search needs only a score back, not gradients, so it suits black-box attacks. (1.1.3)
+- **Package hallucination ("slopsquatting"):** a model invents a dependency name, an attacker registers it. Verify packages before install. (1.3.1, 1.7.1)
+- **k-anonymity's successors:** *l-diversity* requires variety in the sensitive value within each group; *t-closeness* requires each group's distribution to resemble the whole dataset's. (1.4.5)
+- **Training-serving skew:** features computed one way in training and another in production. Looks like drift, but it is a pipeline bug. (1.4.2)
+- **SOC tools read attacker-written text.** An email or log line can carry an injection aimed at your triage assistant. (1.7.3)

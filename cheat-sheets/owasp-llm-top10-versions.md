@@ -30,6 +30,7 @@ Three editions are in circulation, and **study materials mix them**. The outline
 |---|---|
 | Jirupathum Study Guide v2.0 | 2026 ✅ |
 | CLLMSP Handbook v1.0 | 2023 v1.1 ⚠️ |
+| CTD Unofficial Study Guide, Concise Guide and Quizlet file (Dec 2026) | 2025 ⚠️ (one flashcard calls 2025 "current") |
 | Most 2024 books on the ISC2 reference list | 2023 or 2025 ⚠️ |
 
 ---

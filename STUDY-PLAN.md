@@ -1,6 +1,6 @@
 # Study Plan
 
-**Window:** appointments Dec 14, 2026 → Jan 17, 2027 (first-come, first-served — book early; seats near holidays go fast).
+**Window:** appointments mid-Dec 2026 → Jan 24, 2027 (extended from Jan 17; first-come, first-served — book early; seats near holidays go fast).
 **Assumed exam date:** ~Jan 12–16, 2027 → about 4½ weeks. Shift weeks if you book earlier.
 **Cadence:** ~1–1.5 h weekdays, 3 h weekend days. Holidays treated as light days.
 
@@ -25,6 +25,7 @@
 - [ ] Model CIA: extraction, watermark vs fingerprint, signing, pickle/safetensors
 - [ ] NIST AI 100-2 taxonomy (poisoning/privacy sections)
 - [ ] Practice: 50+ D3 questions
+- [ ] CTD **Assessment Test** (100 q, weighted like the exam): do it timed in 1 h 50 min, score each domain separately, and count lucky guesses as wrong
 
 ## Week 3 — Dec 29–Jan 4: Domains 4 & 6 (35%)
 - [ ] D4: NHI identity, delegation (on-behalf-of), RBAC/ABAC/PBAC/JIT, excessive agency, MCP/A2A security, sandboxing, MLOps gates
@@ -36,12 +37,12 @@
 ## Week 4 — Jan 5–11: Domain 5 (19%) + weak spots
 - [ ] AI IR end to end: walk one **prompt-injection data leak** and one **poisoning** incident through every phase (preserve → contain → eradicate → recover → lessons)
 - [ ] Telemetry/SIEM, kill switches, circuit breakers, vector-store recovery, decommissioning
-- [ ] Re-study every Red/Yellow objective
+- [ ] Re-study every Red/Yellow objective: use the [page map](resources/ctd-guide-page-map.md) to read just that lesson, then its 10-question check
 - [ ] **Mock #3** → target ≥ 80% on unseen items
 
 ## Final 3 days
 - [ ] Day −3: Appendix A tables / [frameworks-quick-ref](cheat-sheets/frameworks-quick-ref.md), glossary
-- [ ] Day −2: Weak-spot mode only, light
+- [ ] Day −2: Weak-spot mode only, light; cover the right-hand columns of [confusable pairs](cheat-sheets/confusable-pairs.md) and recall them
 - [ ] Day −1: Exam technique, logistics (route, ID, arrive 30 min early), sleep
 
 ## Score tracker

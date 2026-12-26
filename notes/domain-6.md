@@ -39,3 +39,21 @@
 
 ## Lab tie-in (VAPT mindset)
 Existing pentest methodology (PTES/OWASP WSTG) carries over; add: prompt-level attack libraries, success-rate reporting for probabilistic behavior, and model/dataset artifacts as in-scope assets.
+
+## Gap fill (added Dec 26, 2026)
+Points my notes were missing, found by checking them against the [CTD Unofficial Study Guide](../resources/community.md) objective by objective. Written in my own words; numbers in the examples are mine.
+
+- **STRIDE ↔ property:** Spoofing–authenticity, Tampering–integrity, Repudiation–non-repudiation, Information disclosure–confidentiality, DoS–availability, Elevation–authorization. DREAD *rates* threats; it doesn't find them. (6.1.1)
+- **PASTA in order:** objectives → scope → decomposition → threats → vulnerabilities → attack modeling → risk and impact. (6.1.1)
+- **Insiders:** malicious, negligent (the most common), compromised, and now non-human. (6.1.2)
+- **Availability by name:** *sponge examples* maximize compute per request; *LLMjacking* sells access to a victim's hosted models using stolen cloud keys; deliberately tripping guardrails or kill switches is also a DoS. Limit tokens and spend, not just requests. (6.1.5)
+- **Untrusted content + sensitive data + a way to send or act** in one context = the dangerous combination. Remove any one. (6.1.4)
+- **Rollouts:** canary = real users, small share; shadow = copied traffic, outputs not served; blue-green = instant full switch; A/B = an experiment, not a safety control. (6.2.4)
+- **Roll back the whole release set** (model, prompt, index, guardrails, tools). Unrestricted rollback also enables a **downgrade attack**. (6.2.4)
+- **New embedding model → re-embed everything.** Vectors from different models can't be compared. (6.2.3)
+- **Pin by hash, not name.** A model-hub name can be deleted and re-registered by someone else. (6.3.3)
+- **Hash = unchanged. Signature = unchanged and from whom. Neither = safe.** (6.3.3)
+- **Before testing a hosted model**, check the provider's testing policy; stub agent tools so a successful attack has no real effect. (6.4.1)
+- **How many tries is enough?** An attack that works 5% of the time needs about **59** attempts for a 95% chance of seeing it once. Zero hits in *n* tries only bounds the true rate at roughly **3/n**. Retest fixes with enough runs, plus variants of the original attack. (6.4.2, 6.6.4)
+- **Say which layer held or failed** (model, guardrail, policy, tool permission). It decides who fixes it. (6.4.2, 6.5.1)
+- **A framework label isn't a severity.** Record the framework *edition* with every mapping. (6.5.3)

@@ -21,6 +21,9 @@ All of these are independent, unofficial, and built from the public outline. Qua
 |---|---|---|---|
 | **AI Security Pilot Exam Study Guide v2.0** — Chatchawarn Jirupathum (20 Nov 2026) | 343 pp; every objective incl. 1.4–1.7; running "HomeWave" case; 21 real-world cases; 264 diagrams; 67 practice Qs; Appendix A framework tables; glossary; **7-day final plan** | [PDF download (author's LinkedIn link)](https://lnkd.in/gB3ED78c) · author: [Chatchawarn Jirupathum](https://www.linkedin.com/in/chatchawarnjirupathum/) | Free for non-commercial study; share only the **unchanged** PDF with credit. Uses **OWASP LLM 2026** numbering ✅ |
 | **Unofficial Study Guide: ISC2 AI Security Certification Pilot Exam** — port502 | Ch 0 intro, Ch 1–6 domains by subsection, Ch 7 flashcard tables, Ch 8 **two full practice exams** (second at CISSP difficulty) | [GitHub PDF](https://github.com/port502/isc2-AI-Cert-Book/blob/main/ISC2_AI_Cert_Unofficial_Book.pdf) | CC BY-SA 4.0 |
+| **ISC2 AI Security Certification Unofficial Study Guide** — Certification Tool and Die, ed. u/mikedn02908 (Dec 2026) | 1,236 PDF pp; a lesson for **every one of the 197 objectives**, each with memorization items, a worked example, exam traps and a **10-question check** (1,970 in all); 100-question Assessment Test weighted like the exam; 33 real incidents; glossary, acronyms, footnoted sources | [Study Aids page](https://www.certificationtoolanddie.com/white-papers-study-aids) (Google Drive folder) · [editor on LinkedIn](https://www.linkedin.com/in/mikedn02908/) | © all rights reserved: get it from the author, don't re-host. AI-written (Claude) from ISC2's reference list, then edited. ⚠️ Uses **OWASP LLM 2025** numbering. My [page map](ctd-guide-page-map.md) jumps from objective to page |
+| **ISC2 AI Security Concise Study Guide** — same author (Dec 2026) | 121 pp, 80 sections; only the 91 topics that ISACA's **AAIA / AAISM / AAIR** skip (53) or barely mention (38) | same page | Best fit if you already hold or studied an ISACA AI credential. Companion to the full guide, not a replacement |
+| **Quizlet import file** — same author | 2,117 term/definition pairs, tab-separated, in outline order | same page | Import into Quizlet or Anki for personal use. See the [cross-check notes](../cheat-sheets/confusable-pairs.md#cross-check) for cards to correct |
 | **CLLMSP Official Study Guide & Reference Handbook** — Red Team Leaders (v1.0, 2026) | 26 pp, 9 modules: LLM fundamentals, OWASP LLM, jailbreak taxonomy, governance, privacy/PETs, **MCP security**, agents & vibe coding, AppSec for AI, IAM/vector DB/IR | Course handout (not redistributable) | Good compact read for Domains 4–6. ⚠️ Uses the **2023 (v1.1) OWASP numbering** (e.g., LLM02 = Insecure Output Handling) — *not* the 2026 list. See [cheat-sheets/owasp-llm-top10-versions.md](../cheat-sheets/owasp-llm-top10-versions.md) |
 
 ## Video & audio
@@ -39,6 +42,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 
 ## Suggested combo
 
-- **Read:** one full guide (Jirupathum v2.0 *or* port502) + CLLMSP for MCP/agents.
+- **Read:** one full guide (Jirupathum v2.0 *or* port502) + CLLMSP for MCP/agents. Use the CTD guide as the **look-up reference** for weak objectives; at 1,236 pages it is not a cover-to-cover read this late.
+- **Coming from ISACA AAIA/AAISM/AAIR:** start with the CTD Concise Guide.
 - **Drill:** sebastianmaute flashcards daily + one QuantumBitX or galloway03 160-q timed mock per week.
 - **Listen:** Hub City Learning playlist / audio course during dead time.
