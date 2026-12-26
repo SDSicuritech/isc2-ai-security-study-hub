@@ -2,7 +2,7 @@
 
 Got a question wrong in a mock? Find the objective here and go straight to the lesson, its 10-question check and the answers.
 
-Covers the *ISC2 AI Security Certification Unofficial Study Guide* (Certification Tool and Die, December 2026, 1,236 PDF pages). Page numbers are the ones **printed on the page**; for the page box in a PDF reader, **add 34**. Page numbers will shift if the author publishes a new edition. The guide itself is not in this repo: see [Community resources](community.md) for where to get it.
+Covers the *ISC2 AI Security Certification Unofficial Study Guide* (Certification Tool and Die, December 2026, 1,236 PDF pages). Page numbers are the ones **printed on the page**; for the page box in a PDF reader, **add 34**. Page numbers will shift if the author publishes a new edition. [Open the PDF](../study-guides/ctd/ISC2_AI_Security_Certification_Unofficial_Study_Guide.pdf).
 
 ## Domain 1: AI Concepts & Security Fundamentals
 
