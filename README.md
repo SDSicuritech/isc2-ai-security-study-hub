@@ -144,6 +144,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 | **Quizlet import file** — same author | 2,117 term/definition pairs, tab-separated, in outline order | [Author's Study Aids page](https://www.certificationtoolanddie.com/white-papers-study-aids) | Import into Quizlet or Anki for personal use. See the [cross-check notes](#cross-check) for cards to correct |
 | **Examulator** — same author | ISC2-style exam emulator with an **AI Security pilot question pool** (per the author); quiz, linear and CAT modes, plus analytics to find weak areas. Free, no account; Windows, Mac, Linux, Android, iOS | [Examulator](https://www.certificationtoolanddie.com/products/examulator) | Pick **linear** mode for this exam. I have not reviewed the question pool |
 | **Exam Advantage** — same author | Interactive lessons with self-assessment, including an AI Security course (per the author). Free; desktop, Android open beta | [Exam Advantage](https://www.certificationtoolanddie.com/products/exam-advantage) | The author says pilot candidates probably won't have time to finish it. Better if you plan to sit the exam after public release. Not reviewed by me |
+| **Examulator Discord server** — same author | A bot posts an ISC2-style practice question and answer **every 3 minutes, around the clock**. The invite opens the **#aisc** channel, for this exam. Free; needs a Discord account | [Join on Discord](https://discord.gg/wzxmtj44Pp) | Good for short warm-ups, not a substitute for timed mocks. Questions not reviewed by me |
 | **CLLMSP Official Study Guide & Reference Handbook** — Red Team Leaders (v1.0, 2026) | 26 pp, 9 modules: LLM fundamentals, OWASP LLM, jailbreak taxonomy, governance, privacy/PETs, **MCP security**, agents & vibe coding, AppSec for AI, IAM/vector DB/IR | Course handout (not redistributable) | Good compact read for Domains 4–6. ⚠️ Uses the **2023 (v1.1) OWASP numbering** (e.g., LLM02 = Insecure Output Handling) — *not* the 2026 list. See [cheat-sheets/owasp-llm-top10-versions.md](#owasp-llm-top10-versions) |
 
 ### Video & audio
@@ -151,6 +152,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 | Resource | Format | Link |
 |---|---|---|
 | **Hub City Learning — "ISC2 AI Security Certification"** | YouTube playlist, 44 videos, one per outline item, beginner-friendly | [channel](https://www.youtube.com/@HubCityLearning) · [playlist](https://www.youtube.com/playlist?list=PLXdTYT1tTuMc) |
+| **CISSP Coffee Shot (Pushpak Sharma) — "ISC2 AI Security Certification 2026: Domain by Domain"** | Free YouTube course, 6 videos, one per domain. Recommended by its author; not reviewed by me | [playlist](https://www.youtube.com/playlist?list=PLex_UZhgekDg) |
 | Sebastian Maute's audio course | ~17 episodes, 6–11 min each (good for the commute) | [podcast/](https://github.com/sebastianmaute/isc2aisecurityexam/tree/main/podcast) · [his LinkedIn post](https://lnkd.in/p/gcSYwJAq) |
 | QuantumBitX narrated modules | 184 short videos | [course](https://quantumbitx.github.io/ai-security-pilot-prep) |
 
@@ -1325,7 +1327,8 @@ This hub links to free work that other people built and shared. Full credit to t
 | [Dr. Mel Fenner](https://drmelfenner.com/ai-security-study-guide/) | Free-first study guide and per-domain notes |
 | [Movaci](https://aisec.movaci.study/) | Free study app, 447 explained questions, pilot-format exam |
 | [Hub City Learning](https://www.youtube.com/@HubCityLearning) · Cert Espresso | Free YouTube courses covering the full outline |
-| Certification Tool and Die ([u/mikedn02908](https://www.linkedin.com/in/mikedn02908/)) | Unofficial Study Guide, Concise Guide and Quizlet file for AI Security, the ISSAP guide, Examulator and Exam Advantage · [site](https://www.certificationtoolanddie.com/) |
+| Pushpak Sharma ([CISSP Coffee Shot](https://www.youtube.com/@CISSP-COFFEE-SHOT)) | Free YouTube course, one video per domain |
+| Certification Tool and Die ([u/mikedn02908](https://www.linkedin.com/in/mikedn02908/)) | Unofficial Study Guide, Concise Guide and Quizlet file for AI Security, the ISSAP guide, Examulator, Exam Advantage and the practice-question Discord · [site](https://www.certificationtoolanddie.com/) |
 | Salai MaragathaMani | Shared first-hand pilot timing advice on LinkedIn (no exam content) |
 | Red Team Leaders | CLLMSP handbook (not redistributable; not included here) |
 
