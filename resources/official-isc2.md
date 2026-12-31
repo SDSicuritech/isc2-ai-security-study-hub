@@ -5,6 +5,7 @@
 | Resource | Link | Why |
 |---|---|---|
 | AI Security Pilot Exam Outline (effective 26 Oct 2026) | [PDF](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/certifications/Certs/ai/EXAMS_AI_Security_Pilot_Exam_Outline.pdf) | The blueprint: 6 domains, 41 sub-objectives |
+| ISC2 announcement: pilot exam outline released (Oct 2026) | [isc2.org insight](https://www.isc2.org/Insights/2026/10/isc2-releases-ai-security-certification-pilot-exam-outline) | Official news release for the outline |
 | AI Security Certification program page + FAQ | [isc2.org/new-ai-certification](https://www.isc2.org/new-ai-certification) | Format, eligibility, pilot dates, fees |
 | Suggested References (AI Security Pilot section) | [isc2.org/certifications/references](https://www.isc2.org/certifications/references) | ISC2's own reading list (below) |
 | ISC2 Code of Ethics / Code of Professional Conduct | [isc2.org/ethics](https://www.isc2.org/ethics) | Free; ethics scenarios show up in Domain 2 |
