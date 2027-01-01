@@ -52,7 +52,7 @@ Domains 3 + 5 = 38% of the exam.
 2. **OWASP Top 10 for LLM Applications 2026** + **OWASP Top 10 for Agentic Applications**: read in full ([genai.owasp.org](https://genai.owasp.org/)).
 3. **NIST AI RMF 1.0 + AI 600-1 (GenAI Profile) + AI 100-2 (Adversarial ML taxonomy)**.
 4. **MITRE ATLAS**: tactics, techniques, case studies ([atlas.mitre.org](https://atlas.mitre.org/)).
-5. One full **unofficial study guide** + one **trainer with mock exams** (see [Community](#community)).
+5. One full **unofficial study guide** + one **trainer with mock exams**. Main trainer: [Sebastian Maute's](https://sebastianmaute.github.io/isc2aisecurityexam/), free, no account (see [Community](#community) for guides and other trainers).
 
 <a id="official-isc2"></a>
 ## Official ISC2 Resources
@@ -125,7 +125,7 @@ All of these are independent, unofficial, and built from the public outline. Qua
 
 | Repo | What you get | Live link | License |
 |---|---|---|---|
-| [sebastianmaute/isc2aisecurityexam](https://github.com/sebastianmaute/isc2aisecurityexam) | Browser trainer: ~1,600 flashcards in 14 decks (domains, OWASP LLM + Agentic, ATLAS, NIST, CSA, EU AI Act, 42001), ~1,450 quiz items, 160-q timed mock, weak-spot mode, mindmap PDFs, **audio course** (7 core + 10 bonus episodes) | [trainer](https://sebastianmaute.github.io/isc2aisecurityexam/trainer/) | EUPL-1.2 (CSA-derived parts non-commercial) |
+| ⭐ [sebastianmaute/isc2aisecurityexam](https://github.com/sebastianmaute/isc2aisecurityexam) | **Main trainer.** No account or install; progress stays in your browser. 197 lessons (one per outline topic) with a 10-question test each, 1,725 flashcards in 14 decks (domains, OWASP LLM + Agentic, ATLAS, NIST, CSA, EU AI Act, 42001), 571 scenario questions that explain every option, 957 recall questions, 160-q / 3-hour mock, unanswered-only quiz mode, searchable glossary (450+ abbreviations), mindmaps, **audio course** (7 core + 10 bonus episodes). Counts as of Jan 1, 2027. ⚠️ Built with AI help; the author says an independent expert review is still open | [trainer](https://sebastianmaute.github.io/isc2aisecurityexam/) | EUPL-1.2; lessons and their tests CC BY-NC-SA 4.0; CSA-derived parts non-commercial |
 | [QuantumBitX/ai-security-pilot-prep](https://github.com/QuantumBitX/ai-security-pilot-prep) | Self-paced course: 184 narrated videos, ~1,350 questions, **two 160-q mocks**, date-based study planner, BEST/MOST/FIRST-style scenarios | [course](https://quantumbitx.github.io/ai-security-pilot-prep) | see repo |
 | [galloway03/ai-security-trainer](https://github.com/galloway03/ai-security-trainer) | Lesson per subdomain with traps/exam tips, 500 questions with "where to read more", weighted 160/180 timed exams, daily streak check | [trainer](https://galloway03.github.io/ai-security-trainer/) | see repo |
 | [maxbiddle-cobra/ISC2-AI](https://github.com/maxbiddle-cobra/ISC2-AI) | Mobile-friendly app, 500 items across all objectives, explanations for each distractor, adaptive review | — | see repo |
